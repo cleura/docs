@@ -142,6 +142,7 @@ theme:
       toggle:
         icon: fontawesome/solid/sun
         name: "Switch to light mode"
+  variant: classic
 validation:
   absolute_links: warn
   omitted_files: warn
