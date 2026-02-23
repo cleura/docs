@@ -118,6 +118,7 @@ plugins:
         'reference/versions/public.md': 'reference/services/versions/public.md'
         'reference/volumes/index.md': 'reference/services/volumes/index.md'
 repo_url: https://github.com/cleura/docs
+site_dir: public
 site_name: "Cleura Docs"
 site_url: !ENV [DOCS_SITE_URL, "https://docs.cleura.cloud"]
 theme:
