@@ -72,6 +72,7 @@ markdown_extensions:
   - pymdownx.tabbed:
       alternate_style: true
   - tables
+  - zensical.extensions.glightbox
   - zensical.extensions.macros:
       # yamllint disable-line rule:truthy
       on_error_fail: !ENV [DOCS_FAIL_ON_MACRO_ERROR, True]
@@ -90,7 +91,6 @@ plugins:
       locale: en
       timezone: Etc/UTC
       type: iso_date
-  - glightbox
   - mike:
       alias_type: symlink
       canonical_version: main
