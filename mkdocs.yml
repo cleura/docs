@@ -96,7 +96,6 @@ plugins:
       canonical_version: main
       version_selector: true
   - privacy
-  - search
   - redirects:
       redirect_maps:
         'background/disaster-recovery.md': 'background/recovery-service.md'
