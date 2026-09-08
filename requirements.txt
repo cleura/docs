@@ -1,6 +1,5 @@
 git+https://github.com/squidfunk/mike.git
 mkdocs-git-authors-plugin>=0.6.5
 mkdocs-git-revision-date-localized-plugin
-mkdocs<=1.6.1
 tzdata
 zensical
