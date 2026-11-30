@@ -57,6 +57,8 @@ extra:
 extra_css:
   - assets/stylesheets/cleura-palette.css
   - assets/stylesheets/banner.css
+extra_javascript:
+  - assets/js/open_in_new_tab.js
 markdown_extensions:
   - admonition
   - attr_list
