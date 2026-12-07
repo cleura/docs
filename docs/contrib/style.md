@@ -34,13 +34,13 @@ export CLIFF_MAX_TERM_WIDTH=100
 
 ## Fenced code blocks
 
-Use explicitly named, fenced [code blocks](https://squidfunk.github.io/mkdocs-material/reference/code-blocks/#usage) to ensure correct syntax highlighting.
+Use explicitly named, fenced [code blocks](https://zensical.org/docs/authoring/code-blocks/#usage) to ensure correct syntax highlighting.
 
 Specifically, use `bash` for shell scripts, `json` and `yaml` for JSON and YAML snippets, and `console` for mixed terminal input and output.
 
 ## Macros
 
-Whenever an [`extra` variable](https://www.mkdocs.org/user-guide/configuration/#extra) is defined in `mkdocs.yml`, use a [macro](https://mkdocs-macros-plugin.readthedocs.io/) reference, rather than the plain text.
+Whenever an [`extra` variable](https://zensical.org/docs/setup/basics/#extra) is defined in `mkdocs.yml`, use a [macro](https://zensical.org/docs/compatibility/mkdocs/plugins/#macros) reference, rather than the plain text.
 
 For example, write:
 
@@ -56,7 +56,7 @@ This is supported in {{brand}}.
 
 ## Admonitions
 
-We use only three types of [admonitions](https://squidfunk.github.io/mkdocs-material/reference/admonitions/):
+We use only three [types of admonitions](https://zensical.org/docs/authoring/admonitions/#supported-types):
 Note, Warning, and Danger.
 
 ??? note
@@ -99,4 +99,4 @@ However, footnotes are sometimes practical, for example when you want to add ext
 ## Renamed sources
 
 If you rename an existing Markdown source, the path of the rendered page's [URI](https://en.wikipedia.org/wiki/Uniform_Resource_Identifier) will change.
-In this case, be sure to define a [redirect](https://github.com/mkdocs/mkdocs-redirects) from the old URI to the new one, by adding an entry to the `plugins.redirect.redirect_maps` dictionary in the `mkdocs.yml` configuration file.
+In this case, be sure to define a [redirect](https://zensical.org/docs/setup/redirects/) from the old URI to the new one, by adding an entry to the `plugins.redirect.redirect_maps` dictionary in the `mkdocs.yml` configuration file.
