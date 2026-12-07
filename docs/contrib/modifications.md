@@ -8,8 +8,8 @@ When you submit a patch or a content addition, please follow [the style guide](s
 
 ## Modifying content from your browser
 
-Every page on this site has an Edit button ([:{{config.theme.icon.edit | replace('/','-')}}:]({{page.edit_url}})).
-If you click it, it’ll take you straight to the [corresponding source page]({{page.edit_url}}) in GitHub.
+Every page on this site has an Edit button (:{{config.theme.icon.edit | replace('/','-')}}:).
+If you click it, it’ll take you straight to the corresponding source page in GitHub.
 Then, you can follow [GitHub’s documentation](https://docs.github.com/en/repositories/working-with-files/managing-files/editing-files#editing-files-in-another-users-repository) on how to propose changes to another user’s repository.
 
 ## Modifying content using Git
