@@ -1,1 +1,1 @@
-../../../../submodules/launch-pad/README.md
+../../../.submodules/launch-pad/README.md

@@ -1,12 +1,9 @@
-[submodule "submodules/launch-pad"]
-	path = submodules/launch-pad
-	url = https://github.com/cleura/launch-pad
-	branch = main
-[submodule "submodules/cleura-skills"]
-	path = submodules/cleura-skills
+[submodule "skills"]
+	path = .agents/skills
 	url = https://github.com/cleura/skills
-	branch = main
-[submodule "submodules/cleura-cli"]
-	path = submodules/cleura-cli
+[submodule "launch-pad"]
+	path = docs/.submodules/launch-pad
+	url = https://github.com/cleura/launch-pad
+[submodule "cleura-cli"]
+	path = docs/.submodules/cleura-cli
 	url = https://github.com/cleura/cleura-cli
-	branch = main

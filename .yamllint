@@ -3,7 +3,8 @@ extends: default
 ignore: |
   .tox/
   .gitlab-ci.yml
-  submodules/
+  .submodules/
+  .agents/skills
 rules:
   braces:
     max-spaces-inside: 1
