@@ -67,11 +67,16 @@ markdown_extensions:
   - pymdownx.emoji:
       emoji_generator: !!python/name:material.extensions.emoji.to_svg
       emoji_index: !!python/name:material.extensions.emoji.twemoji
+  - pymdownx.smartsymbols
   - pymdownx.superfences
   - pymdownx.tabbed:
       alternate_style: true
-  - smarty
   - tables
+  - zensical.extensions.glightbox
+  - zensical.extensions.macros:
+      # yamllint disable-line rule:truthy
+      on_error_fail: !ENV [DOCS_FAIL_ON_MACRO_ERROR, True]
+      on_undefined: strict
 plugins:
   - awesome-nav
   - git-authors:
@@ -86,17 +91,11 @@ plugins:
       locale: en
       timezone: Etc/UTC
       type: iso_date
-  - glightbox
-  - macros:
-      # yamllint disable-line rule:truthy
-      on_error_fail: !ENV [DOCS_FAIL_ON_MACRO_ERROR, True]
-      on_undefined: strict
   - mike:
       alias_type: symlink
       canonical_version: sto2hs
       version_selector: true
   - privacy
-  - search
   - redirects:
       redirect_maps:
         'background/disaster-recovery.md': 'background/recovery-service.md'
@@ -118,6 +117,7 @@ plugins:
         'reference/versions/public.md': 'reference/services/versions/public.md'
         'reference/volumes/index.md': 'reference/services/volumes/index.md'
 repo_url: https://github.com/cleura/docs
+site_dir: public
 site_name: "Cleura Docs"
 site_url: !ENV [DOCS_SITE_URL, "https://docs.cleura.cloud"]
 theme:
@@ -132,16 +132,24 @@ theme:
   logo: assets/logo.png
   name: material
   palette:
+    # Palette toggle for automatic mode
+    - media: "(prefers-color-scheme)"
+      toggle:
+        icon: lucide/sun-moon
+        name: "Switch to light mode"
+    # Palette toggle for light mode
     - media: "(prefers-color-scheme: light)"
       scheme: default
       toggle:
-        icon: fontawesome/solid/moon
+        icon: lucide/sun
         name: "Switch to dark mode"
+    # Palette toggle for dark mode
     - media: "(prefers-color-scheme: dark)"
       scheme: slate
       toggle:
-        icon: fontawesome/solid/sun
-        name: "Switch to light mode"
+        icon: lucide/moon
+        name: "Switch to system preference"
+  variant: classic
 validation:
   absolute_links: warn
   omitted_files: warn
