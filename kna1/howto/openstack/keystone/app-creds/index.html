@@ -1,4 +1,9 @@
-<!DOCTYPE html><html lang="en" class="no-js"><head>
+
+
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
     
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width,initial-scale=1">
@@ -8,6 +13,8 @@
       
       
         <link rel="canonical" href="https://docs.cleura.cloud/kna1/howto/openstack/keystone/app-creds/">
+      
+      
       
       
         <link rel="prev" href="../">
@@ -20,18 +27,24 @@
       
       
       <link rel="icon" href="../../../../assets/favicon.ico">
-      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
+      <meta name="generator" content="zensical-0.1.5">
     
     
       
-        <title>Application credentials - Cleura&nbsp;Docs</title>
+        <title>Application credentials - Cleura Docs</title>
       
     
     
-      <link rel="stylesheet" href="../../../../assets/stylesheets/main.57a0d79d.min.css">
       
         
-        <link rel="stylesheet" href="../../../../assets/stylesheets/palette.fb2fffe2.min.css">
+      
+      <link rel="stylesheet" href="../../../../assets/stylesheets/classic/main.0006804e.min.css">
+      
+        
+          
+        
+        <link rel="stylesheet" href="../../../../assets/stylesheets/classic/palette.813d4b3f.min.css">
+      
       
       
 
@@ -45,7 +58,7 @@
         
         
         
-        <link rel="stylesheet" href="../../../../assets/external/fonts.googleapis.com/css.49ea35f2.css">
+        <link href="../../../../assets/external/fonts.googleapis.com/css.311234c6.css" rel="stylesheet">
         <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
       
     
@@ -54,30 +67,20 @@
     
       <link rel="stylesheet" href="../../../../assets/stylesheets/banner.css">
     
-    <script>__md_scope=new URL("../../../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    <script>__md_scope=new URL("../../../..",location),__md_scope.pathname.endsWith("/")||(__md_scope=new URL(__md_scope.pathname+"/",location)),__md_hash=e=>[...e].reduce(((e,t)=>(e<<5)-e+t.charCodeAt(0)),0),__md_get=(e,t=localStorage,_=__md_scope)=>JSON.parse(t.getItem(_.pathname+"."+e)),__md_set=(e,t,_=localStorage,a=__md_scope)=>{try{_.setItem(a.pathname+"."+e,JSON.stringify(t))}catch(e){}},document.documentElement.setAttribute("data-platform",navigator.platform)</script>
     
       
   
 
 
-  <script defer="" data-domain="docs.cleura.cloud" src="../../../../assets/external/plausible.io/js/plausible.js"></script>
+  <script data-domain="docs.cleura.cloud" defer src="../../../../assets/external/plausible.io/js/plausible.js"></script>
   
     <script>"undefined"!=typeof __md_analytics&&__md_analytics()</script>
   
 
     
     
-  <link href="../../../../assets/stylesheets/glightbox.min.css" rel="stylesheet"><script src="../../../../assets/javascripts/glightbox.min.js"></script><style id="glightbox-style">
-            html.glightbox-open { overflow: initial; height: 100%; }
-            .gslide-title { margin-top: 0px; user-select: text; }
-            .gslide-desc { color: #666; user-select: text; }
-            .gslide-image img { background: white; }
-            .gscrollbar-fixer { padding-right: 15px; }
-            .gdesc-inner { font-size: 0.75rem; }
-            body[data-md-color-scheme="slate"] .gdesc-inner { background: var(--md-default-bg-color); }
-            body[data-md-color-scheme="slate"] .gslide-title { color: var(--md-default-fg-color); }
-            body[data-md-color-scheme="slate"] .gslide-desc { color: var(--md-default-fg-color); }
-        </style></head>
+  </head>
   
   
     
@@ -92,20 +95,17 @@
     
     <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
     <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
-    <label class="md-overlay" for="__drawer"></label>
+    <label class="md-overlay" for="__drawer" aria-hidden="true"></label>
     <div data-md-component="skip">
-      
-        
-        <a href="#application-credentials" class="md-skip">
-          Skip to content
-        </a>
-      
+      <a href="#__skip" class="md-skip">
+        Skip to content
+      </a>
     </div>
     <div data-md-component="announce">
       
     </div>
     
-      <div data-md-color-scheme="default" data-md-component="outdated" hidden="">
+      <div data-md-color-scheme="default" data-md-component="outdated" hidden>
         
           <aside class="md-banner md-banner--warning">
             <div class="md-banner__inner md-grid md-typeset">
@@ -113,7 +113,7 @@
   You are viewing documentation for the <strong>Kna1</strong> region.
 
             </div>
-            <script>var el=document.querySelector("[data-md-component=outdated]"),base=new URL("../../../.."),outdated=__md_get("__outdated",sessionStorage,base);!0===outdated&&el&&(el.hidden=!1)</script>
+            <script>var el=document.querySelector("[data-md-component=outdated]"),base=new URL("../../../..",location),outdated=__md_get("__outdated",sessionStorage,base);!0===outdated&&el&&(el.hidden=!1)</script>
           </aside>
         
       </div>
@@ -125,20 +125,21 @@
 
 <header class="md-header md-header--shadow" data-md-component="header">
   <nav class="md-header__inner md-grid" aria-label="Header">
-    <a href="../../../.." title="Cleura&nbsp;Docs" class="md-header__button md-logo" aria-label="Cleura&nbsp;Docs" data-md-component="logo">
+    <a href="../../../.." title="Cleura Docs" class="md-header__button md-logo" aria-label="Cleura Docs" data-md-component="logo">
       
-  <img src="../../../../assets/logo.png" alt="logo">
+  <img src="../../../../assets/logo.png" alt="Cleura Docs">
 
     </a>
     <label class="md-header__button md-icon" for="__drawer">
       
-      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"></path></svg>
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+      <span class="md-visually-hidden">Navigation</span>
     </label>
     <div class="md-header__title" data-md-component="header-title">
       <div class="md-header__ellipsis">
         <div class="md-header__topic">
           <span class="md-ellipsis">
-            Cleura&nbsp;Docs
+            Cleura Docs
           </span>
         </div>
         <div class="md-header__topic" data-md-component="header-topic">
@@ -157,20 +158,20 @@
     
     
     
-    <input class="md-option" data-md-color-media="(prefers-color-scheme: light)" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo" aria-label="Switch to dark mode" type="radio" name="__palette" id="__palette_0">
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: light)" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
     
-      <label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden="">
-        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M256 0C114.6 0 0 114.6 0 256s114.6 256 256 256c68.8 0 131.3-27.2 177.3-71.4 7.3-7 9.4-17.9 5.3-27.1s-13.7-14.9-23.8-14.1c-4.9.4-9.8.6-14.8.6-101.6 0-184-82.4-184-184 0-72.1 41.5-134.6 102.1-164.8 9.1-4.5 14.3-14.3 13.1-24.4s-8.6-18.3-18.5-20.5C294.4 2.2 275.4 0 256 0"></path></svg>
+      <label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 7.3.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2026 Fonticons, Inc.--><path fill="currentColor" d="M256 0C114.6 0 0 114.6 0 256s114.6 256 256 256c68.8 0 131.3-27.2 177.3-71.4 7.3-7 9.4-17.9 5.3-27.1s-13.7-14.9-23.8-14.1c-4.9.4-9.8.6-14.8.6-101.6 0-184-82.4-184-184 0-72.1 41.5-134.6 102.1-164.8 9.1-4.5 14.3-14.3 13.1-24.4s-8.6-18.3-18.5-20.5C294.4 2.2 275.4 0 256 0"/></svg>
       </label>
     
   
     
     
     
-    <input class="md-option" data-md-color-media="(prefers-color-scheme: dark)" data-md-color-scheme="slate" data-md-color-primary="indigo" data-md-color-accent="indigo" aria-label="Switch to light mode" type="radio" name="__palette" id="__palette_1">
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: dark)" data-md-color-scheme="slate" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
     
-      <label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden="">
-        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 576 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M178.2-10.1c7.4-3.1 15.8-2.2 22.5 2.2l87.8 58.2 87.8-58.2c6.7-4.4 15.1-5.2 22.5-2.2S411.4-.5 413 7.3l20.9 103.2 103.2 20.9c7.8 1.6 14.4 7 17.4 14.3s2.2 15.8-2.2 22.5L494.1 256l58.2 87.8c4.4 6.7 5.2 15.1 2.2 22.5s-9.6 12.8-17.4 14.3l-103.3 20.8L413 504.7c-1.6 7.8-7 14.4-14.3 17.4s-15.8 2.2-22.5-2.2l-87.8-58.2-87.8 58.2c-6.7 4.4-15.1 5.2-22.5 2.2s-12.8-9.6-14.3-17.4L143 401.4 39.7 380.5c-7.8-1.6-14.4-7-17.4-14.3s-2.2-15.8 2.2-22.5L82.7 256l-58.2-87.8c-4.4-6.7-5.2-15.1-2.2-22.5s9.6-12.8 17.4-14.3L143 110.6 163.9 7.3c1.6-7.8 7-14.4 14.3-17.4M207.6 256a80.4 80.4 0 1 1 160.8 0 80.4 80.4 0 1 1-160.8 0m208.8 0a128.4 128.4 0 1 0-256.8 0 128.4 128.4 0 1 0 256.8 0"></path></svg>
+      <label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 576 512"><!--! Font Awesome Free 7.3.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2026 Fonticons, Inc.--><path fill="currentColor" d="M288-32c8.4 0 16.3 4.4 20.6 11.7l55.5 92.6L468.9 46c8.2-2 16.9.4 22.8 6.3S500 67 498 75.1l-26.3 104.7 92.7 55.5c7.2 4.3 11.7 12.2 11.7 20.6s-4.4 16.3-11.7 20.6l-92.7 55.6L498 436.8c2 8.2-.4 16.9-6.3 22.8S477 468 468.9 466l-104.7-26.3-55.5 92.7c-4.3 7.2-12.2 11.7-20.6 11.7s-16.3-4.4-20.6-11.7l-55.6-92.7L107.2 466c-8.2 2-16.8-.4-22.8-6.3S76 445 78 436.8l26.2-104.7-92.6-55.5C4.4 272.2 0 264.4 0 256s4.4-16.3 11.7-20.6l92.6-55.5L78 75.1c-2-8.2.3-16.8 6.3-22.8S99 44 107.2 46l104.7 26.2 55.5-92.6 1.8-2.6c4.5-5.7 11.4-9.1 18.8-9.1zm0 144a144 144 0 1 0 0 288 144 144 0 1 0 0-288m0 240a96 96 0 1 1 0-192 96 96 0 1 1 0 192"/></svg>
       </label>
     
   
@@ -186,55 +187,29 @@
       
         <label class="md-header__button md-icon" for="__search">
           
-          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"></path></svg>
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+          <span class="md-visually-hidden">Search</span>
         </label>
-        <div class="md-search" data-md-component="search" role="dialog">
-  <label class="md-search__overlay" for="__search"></label>
-  <div class="md-search__inner" role="search">
-    <form class="md-search__form" name="search">
-      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required="">
-      <label class="md-search__icon md-icon" for="__search">
-        
-        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"></path></svg>
-        
-        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"></path></svg>
-      </label>
-      <nav class="md-search__options" aria-label="Search">
-        
-        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
-          
-          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"></path></svg>
-        </button>
-      </nav>
-      
-    </form>
-    <div class="md-search__output">
-      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix="">
-        <div class="md-search-result" data-md-component="search-result">
-          <div class="md-search-result__meta">
-            Initializing search
-          </div>
-          <ol class="md-search-result__list" role="presentation"></ol>
-        </div>
-      </div>
-    </div>
-  </div>
+        <div class="md-search" data-md-component="search" role="dialog" aria-label="Search">
+  <button type="button" class="md-search__button">
+    Search
+  </button>
 </div>
       
     
-    
-      <div class="md-header__source">
+    <div class="md-header__source">
+      
         <a href="https://github.com/cleura/docs" title="Go to repository" class="md-source" data-md-component="source">
   <div class="md-source__icon md-icon">
     
-    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M173.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3.3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6m-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5.3-6.2 2.3m44.2-1.7c-2.9.7-4.9 2.6-4.6 4.9.3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9M252.8 8C114.1 8 8 113.3 8 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C436.2 457.8 504 362.9 504 252 504 113.3 391.5 8 252.8 8M105.2 352.9c-1.3 1-1 3.3.7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1m-10.8-8.1c-.7 1.3.3 2.9 2.3 3.9 1.6 1 3.6.7 4.3-.7.7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3.7m32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3.7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1m-11.4-14.7c-1.6 1-1.6 3.6 0 5.9s4.3 3.3 5.6 2.3c1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2"></path></svg>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 7.3.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2026 Fonticons, Inc.--><path fill="currentColor" d="M216.5 362.5c-66-8-112.5-55.5-112.5-117 0-25 9-52 24-70-6.5-16.5-5.5-51.5 2-66 20-2.5 47 8 63 22.5 19-6 39-9 63.5-9s44.5 3 62.5 8.5c15.5-14 43-24.5 63-22 7 13.5 8 48.5 1.5 65.5 16 19 24.5 44.5 24.5 70.5 0 61.5-46.5 108-113.5 116.5 17 11 28.5 35 28.5 62.5v52c0 15 12.5 23.5 27.5 17.5C441 459.5 512 369 512 257 512 115.5 397 0 255.5 0S0 115.5 0 257c0 111 70.5 203 165.5 237.5 13.5 5 26.5-4 26.5-17.5v-40c-7 3-16 5-24 5-33 0-52.5-18-66.5-51.5-5.5-13.5-11.5-21.5-23-23-6-.5-8-3-8-6 0-6 10-10.5 20-10.5 14.5 0 27 9 40 27.5 10 14.5 20.5 21 33 21s20.5-4.5 32-16c8.5-8.5 15-16 21-21"/></svg>
   </div>
   <div class="md-source__repository">
     GitHub
   </div>
 </a>
-      </div>
-    
+      
+    </div>
   </nav>
   
 </header>
@@ -251,7 +226,7 @@
           
             
               
-              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation">
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
                 <div class="md-sidebar__scrollwrap">
                   <div class="md-sidebar__inner">
                     
@@ -260,19 +235,19 @@
 
 <nav class="md-nav md-nav--primary" aria-label="Navigation" data-md-level="0">
   <label class="md-nav__title" for="__drawer">
-    <a href="../../../.." title="Cleura&nbsp;Docs" class="md-nav__button md-logo" aria-label="Cleura&nbsp;Docs" data-md-component="logo">
+    <a href="../../../.." title="Cleura Docs" class="md-nav__button md-logo" aria-label="Cleura Docs" data-md-component="logo">
       
-  <img src="../../../../assets/logo.png" alt="logo">
+  <img src="../../../../assets/logo.png" alt="Cleura Docs">
 
     </a>
-    Cleura&nbsp;Docs
+    Cleura Docs
   </label>
   
     <div class="md-nav__source">
       <a href="https://github.com/cleura/docs" title="Go to repository" class="md-source" data-md-component="source">
   <div class="md-source__icon md-icon">
     
-    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M173.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3.3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6m-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5.3-6.2 2.3m44.2-1.7c-2.9.7-4.9 2.6-4.6 4.9.3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9M252.8 8C114.1 8 8 113.3 8 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C436.2 457.8 504 362.9 504 252 504 113.3 391.5 8 252.8 8M105.2 352.9c-1.3 1-1 3.3.7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1m-10.8-8.1c-.7 1.3.3 2.9 2.3 3.9 1.6 1 3.6.7 4.3-.7.7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3.7m32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3.7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1m-11.4-14.7c-1.6 1-1.6 3.6 0 5.9s4.3 3.3 5.6 2.3c1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2"></path></svg>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 7.3.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2026 Fonticons, Inc.--><path fill="currentColor" d="M216.5 362.5c-66-8-112.5-55.5-112.5-117 0-25 9-52 24-70-6.5-16.5-5.5-51.5 2-66 20-2.5 47 8 63 22.5 19-6 39-9 63.5-9s44.5 3 62.5 8.5c15.5-14 43-24.5 63-22 7 13.5 8 48.5 1.5 65.5 16 19 24.5 44.5 24.5 70.5 0 61.5-46.5 108-113.5 116.5 17 11 28.5 35 28.5 62.5v52c0 15 12.5 23.5 27.5 17.5C441 459.5 512 369 512 257 512 115.5 397 0 255.5 0S0 115.5 0 257c0 111 70.5 203 165.5 237.5 13.5 5 26.5-4 26.5-17.5v-40c-7 3-16 5-24 5-33 0-52.5-18-66.5-51.5-5.5-13.5-11.5-21.5-23-23-6-.5-8-3-8-6 0-6 10-10.5 20-10.5 14.5 0 27 9 40 27.5 10 14.5 20.5 21 33 21s20.5-4.5 32-16c8.5-8.5 15-16 21-21"/></svg>
   </div>
   <div class="md-source__repository">
     GitHub
@@ -280,7 +255,7 @@
 </a>
     </div>
   
-  <ul class="md-nav__list" data-md-scrollfix="">
+  <ul class="md-nav__list" data-md-scrollfix>
     
       
       
@@ -296,8 +271,7 @@
   <span class="md-ellipsis">
     
   
-    Start Here!
-  
+  Start Here!
 
     
   </span>
@@ -348,7 +322,7 @@
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2" checked="">
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2" checked>
         
           
           <div class="md-nav__link md-nav__container">
@@ -359,8 +333,7 @@
   <span class="md-ellipsis">
     
   
-    How-To Guides
-  
+  How-To Guides
 
     
   </span>
@@ -376,21 +349,21 @@
             
           </div>
         
-        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="true">
-          <label class="md-nav__title" for="__nav_2">
-            <span class="md-nav__icon md-icon"></span>
-            
-  
-    How-To Guides
-  
-
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix="">
-            
+        
+          <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="true">
+            <label class="md-nav__title" for="__nav_2">
+              <span class="md-nav__icon md-icon"></span>
               
-            
+  
+  How-To Guides
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
               
                 
+              
+                
+                  
   
   
   
@@ -416,7 +389,7 @@
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_2">
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_2" >
         
           
           <label class="md-nav__link" for="__nav_2_2" id="__nav_2_2_label" tabindex="0">
@@ -426,8 +399,7 @@
   <span class="md-ellipsis">
     
   
-    Getting Started
-  
+  Getting Started
 
     
   </span>
@@ -437,19 +409,19 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_2_2_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_2_2">
-            <span class="md-nav__icon md-icon"></span>
-            
+        
+          <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_2_2_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_2_2">
+              <span class="md-nav__icon md-icon"></span>
+              
   
-    Getting Started
-  
+  Getting Started
 
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix="">
-            
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
               
                 
+                  
   
   
   
@@ -462,8 +434,7 @@
   <span class="md-ellipsis">
     
   
-    Creating a new account
-  
+  Creating a new account
 
     
   </span>
@@ -474,10 +445,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -490,8 +461,7 @@
   <span class="md-ellipsis">
     
   
-    Accessing the OpenStack API
-  
+  Accessing the OpenStack API
 
     
   </span>
@@ -502,10 +472,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -518,8 +488,7 @@
   <span class="md-ellipsis">
     
   
-    Accessing the Cleura Cloud REST API
-  
+  Accessing the Cleura Cloud REST API
 
     
   </span>
@@ -530,10 +499,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -546,8 +515,7 @@
   <span class="md-ellipsis">
     
   
-    Deploying your first resources
-  
+  Deploying your first resources
 
     
   </span>
@@ -558,10 +526,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -587,7 +555,7 @@
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_2_5">
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_2_5" >
         
           
           <div class="md-nav__link md-nav__container">
@@ -598,8 +566,7 @@
   <span class="md-ellipsis">
     
   
-    Cleura Cloud Launch Pad
-  
+  Cleura Cloud Launch Pad
 
     
   </span>
@@ -615,21 +582,21 @@
             
           </div>
         
-        <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_2_2_5_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_2_2_5">
-            <span class="md-nav__icon md-icon"></span>
-            
-  
-    Cleura Cloud Launch Pad
-  
-
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix="">
-            
+        
+          <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_2_2_5_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_2_2_5">
+              <span class="md-nav__icon md-icon"></span>
               
-            
+  
+  Cleura Cloud Launch Pad
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
               
                 
+              
+                
+                  
   
   
   
@@ -642,8 +609,7 @@
   <span class="md-ellipsis">
     
   
-    Cleura Cloud Launch Pad (Ansible)
-  
+  Cleura Cloud Launch Pad (Ansible)
 
     
   </span>
@@ -654,10 +620,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -670,8 +636,7 @@
   <span class="md-ellipsis">
     
   
-    Cleura Cloud Launch Pad (OpenStack Heat)
-  
+  Cleura Cloud Launch Pad (OpenStack Heat)
 
     
   </span>
@@ -682,10 +647,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -698,8 +663,7 @@
   <span class="md-ellipsis">
     
   
-    Cleura Cloud Launch Pad (OpenTofu)
-  
+  Cleura Cloud Launch Pad (OpenTofu)
 
     
   </span>
@@ -710,26 +674,28 @@
     </li>
   
 
+                
               
-            
-          </ul>
-        </nav>
+            </ul>
+          </nav>
+        
       
     </li>
   
 
+                
               
-            
-          </ul>
-        </nav>
+            </ul>
+          </nav>
+        
       
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
     
@@ -767,7 +733,7 @@
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_3" checked="">
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_3" checked>
         
           
           <div class="md-nav__link md-nav__container">
@@ -778,8 +744,7 @@
   <span class="md-ellipsis">
     
   
-    OpenStack
-  
+  OpenStack
 
     
   </span>
@@ -795,21 +760,21 @@
             
           </div>
         
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_2_3_label" aria-expanded="true">
-          <label class="md-nav__title" for="__nav_2_3">
-            <span class="md-nav__icon md-icon"></span>
-            
-  
-    OpenStack
-  
-
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix="">
-            
+        
+          <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_2_3_label" aria-expanded="true">
+            <label class="md-nav__title" for="__nav_2_3">
+              <span class="md-nav__icon md-icon"></span>
               
-            
+  
+  OpenStack
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
               
                 
+              
+                
+                  
   
   
   
@@ -849,7 +814,7 @@
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_3_2">
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_3_2" >
         
           
           <div class="md-nav__link md-nav__container">
@@ -860,8 +825,7 @@
   <span class="md-ellipsis">
     
   
-    Compute (Nova)
-  
+  Compute (Nova)
 
     
   </span>
@@ -877,21 +841,21 @@
             
           </div>
         
-        <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_2_3_2_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_2_3_2">
-            <span class="md-nav__icon md-icon"></span>
-            
-  
-    Compute (Nova)
-  
-
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix="">
-            
+        
+          <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_2_3_2_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_2_3_2">
+              <span class="md-nav__icon md-icon"></span>
               
-            
+  
+  Compute (Nova)
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
               
                 
+              
+                
+                  
   
   
   
@@ -904,8 +868,7 @@
   <span class="md-ellipsis">
     
   
-    Managing SSH keypairs
-  
+  Managing SSH keypairs
 
     
   </span>
@@ -916,10 +879,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -932,8 +895,7 @@
   <span class="md-ellipsis">
     
   
-    Creating new servers
-  
+  Creating new servers
 
     
   </span>
@@ -944,10 +906,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -960,8 +922,7 @@
   <span class="md-ellipsis">
     
   
-    Creating servers behind a Clavister NetWall instance
-  
+  Creating servers behind a Clavister NetWall instance
 
     
   </span>
@@ -972,10 +933,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -988,8 +949,7 @@
   <span class="md-ellipsis">
     
   
-    Using server groups
-  
+  Using server groups
 
     
   </span>
@@ -1000,10 +960,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -1016,8 +976,7 @@
   <span class="md-ellipsis">
     
   
-    Launching a server with a configuration drive
-  
+  Launching a server with a configuration drive
 
     
   </span>
@@ -1028,10 +987,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -1044,8 +1003,7 @@
   <span class="md-ellipsis">
     
   
-    Resizing a server
-  
+  Resizing a server
 
     
   </span>
@@ -1056,10 +1014,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -1072,8 +1030,7 @@
   <span class="md-ellipsis">
     
   
-    Moving a server from one region to another
-  
+  Moving a server from one region to another
 
     
   </span>
@@ -1084,10 +1041,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -1100,8 +1057,7 @@
   <span class="md-ellipsis">
     
   
-    Converting a boot-from-image server to boot-from-volume
-  
+  Converting a boot-from-image server to boot-from-volume
 
     
   </span>
@@ -1112,10 +1068,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -1128,8 +1084,7 @@
   <span class="md-ellipsis">
     
   
-    Restoring a server to a snapshot
-  
+  Restoring a server to a snapshot
 
     
   </span>
@@ -1140,10 +1095,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -1156,8 +1111,7 @@
   <span class="md-ellipsis">
     
   
-    Rescuing a server
-  
+  Rescuing a server
 
     
   </span>
@@ -1168,18 +1122,19 @@
     </li>
   
 
+                
               
-            
-          </ul>
-        </nav>
+            </ul>
+          </nav>
+        
       
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -1209,7 +1164,7 @@
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_3_3">
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_3_3" >
         
           
           <div class="md-nav__link md-nav__container">
@@ -1220,8 +1175,7 @@
   <span class="md-ellipsis">
     
   
-    Networking (Neutron)
-  
+  Networking (Neutron)
 
     
   </span>
@@ -1237,21 +1191,21 @@
             
           </div>
         
-        <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_2_3_3_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_2_3_3">
-            <span class="md-nav__icon md-icon"></span>
-            
-  
-    Networking (Neutron)
-  
-
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix="">
-            
+        
+          <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_2_3_3_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_2_3_3">
+              <span class="md-nav__icon md-icon"></span>
               
-            
+  
+  Networking (Neutron)
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
               
                 
+              
+                
+                  
   
   
   
@@ -1264,8 +1218,7 @@
   <span class="md-ellipsis">
     
   
-    Creating new networks
-  
+  Creating new networks
 
     
   </span>
@@ -1276,10 +1229,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -1292,8 +1245,7 @@
   <span class="md-ellipsis">
     
   
-    Creating security groups
-  
+  Creating security groups
 
     
   </span>
@@ -1304,10 +1256,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -1320,8 +1272,7 @@
   <span class="md-ellipsis">
     
   
-    Assigning multiple public (floating) IPs to a server
-  
+  Assigning multiple public (floating) IPs to a server
 
     
   </span>
@@ -1332,10 +1283,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -1348,8 +1299,7 @@
   <span class="md-ellipsis">
     
   
-    Creating a VPN connection between regions
-  
+  Creating a VPN connection between regions
 
     
   </span>
@@ -1360,10 +1310,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -1376,8 +1326,7 @@
   <span class="md-ellipsis">
     
   
-    Deleting networks
-  
+  Deleting networks
 
     
   </span>
@@ -1388,18 +1337,19 @@
     </li>
   
 
+                
               
-            
-          </ul>
-        </nav>
+            </ul>
+          </nav>
+        
       
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -1423,7 +1373,7 @@
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_3_4">
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_3_4" >
         
           
           <div class="md-nav__link md-nav__container">
@@ -1434,8 +1384,7 @@
   <span class="md-ellipsis">
     
   
-    DNS (Designate)
-  
+  DNS (Designate)
 
     
   </span>
@@ -1451,21 +1400,21 @@
             
           </div>
         
-        <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_2_3_4_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_2_3_4">
-            <span class="md-nav__icon md-icon"></span>
-            
-  
-    DNS (Designate)
-  
-
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix="">
-            
+        
+          <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_2_3_4_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_2_3_4">
+              <span class="md-nav__icon md-icon"></span>
               
-            
+  
+  DNS (Designate)
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
               
                 
+              
+                
+                  
   
   
   
@@ -1478,8 +1427,7 @@
   <span class="md-ellipsis">
     
   
-    Managing zones
-  
+  Managing zones
 
     
   </span>
@@ -1490,10 +1438,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -1506,8 +1454,7 @@
   <span class="md-ellipsis">
     
   
-    Managing resource record sets
-  
+  Managing resource record sets
 
     
   </span>
@@ -1518,18 +1465,19 @@
     </li>
   
 
+                
               
-            
-          </ul>
-        </nav>
+            </ul>
+          </nav>
+        
       
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -1557,7 +1505,7 @@
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_3_5">
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_3_5" >
         
           
           <div class="md-nav__link md-nav__container">
@@ -1568,8 +1516,7 @@
   <span class="md-ellipsis">
     
   
-    Load balancing (Octavia)
-  
+  Load balancing (Octavia)
 
     
   </span>
@@ -1585,21 +1532,21 @@
             
           </div>
         
-        <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_2_3_5_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_2_3_5">
-            <span class="md-nav__icon md-icon"></span>
-            
-  
-    Load balancing (Octavia)
-  
-
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix="">
-            
+        
+          <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_2_3_5_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_2_3_5">
+              <span class="md-nav__icon md-icon"></span>
               
-            
+  
+  Load balancing (Octavia)
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
               
                 
+              
+                
+                  
   
   
   
@@ -1612,8 +1559,7 @@
   <span class="md-ellipsis">
     
   
-    Setting up a TCP load balancer
-  
+  Setting up a TCP load balancer
 
     
   </span>
@@ -1624,10 +1570,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -1640,8 +1586,7 @@
   <span class="md-ellipsis">
     
   
-    HTTPS-terminating load balancers
-  
+  HTTPS-terminating load balancers
 
     
   </span>
@@ -1652,10 +1597,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -1668,8 +1613,7 @@
   <span class="md-ellipsis">
     
   
-    Using layer 7 redirection
-  
+  Using layer 7 redirection
 
     
   </span>
@@ -1680,10 +1624,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -1696,8 +1640,7 @@
   <span class="md-ellipsis">
     
   
-    Enabling load balancer metrics
-  
+  Enabling load balancer metrics
 
     
   </span>
@@ -1708,18 +1651,19 @@
     </li>
   
 
+                
               
-            
-          </ul>
-        </nav>
+            </ul>
+          </nav>
+        
       
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -1747,7 +1691,7 @@
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_3_6">
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_3_6" >
         
           
           <div class="md-nav__link md-nav__container">
@@ -1758,8 +1702,7 @@
   <span class="md-ellipsis">
     
   
-    Block storage (Cinder)
-  
+  Block storage (Cinder)
 
     
   </span>
@@ -1775,21 +1718,21 @@
             
           </div>
         
-        <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_2_3_6_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_2_3_6">
-            <span class="md-nav__icon md-icon"></span>
-            
-  
-    Block storage (Cinder)
-  
-
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix="">
-            
+        
+          <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_2_3_6_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_2_3_6">
+              <span class="md-nav__icon md-icon"></span>
               
-            
+  
+  Block storage (Cinder)
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
               
                 
+              
+                
+                  
   
   
   
@@ -1802,8 +1745,7 @@
   <span class="md-ellipsis">
     
   
-    Resizing a volume
-  
+  Resizing a volume
 
     
   </span>
@@ -1814,10 +1756,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -1830,8 +1772,7 @@
   <span class="md-ellipsis">
     
   
-    Encrypted volumes
-  
+  Encrypted volumes
 
     
   </span>
@@ -1842,10 +1783,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -1858,8 +1799,7 @@
   <span class="md-ellipsis">
     
   
-    Changing a volume’s type
-  
+  Changing a volume's type
 
     
   </span>
@@ -1870,10 +1810,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -1886,8 +1826,7 @@
   <span class="md-ellipsis">
     
   
-    Transferring data between volumes
-  
+  Transferring data between volumes
 
     
   </span>
@@ -1898,18 +1837,19 @@
     </li>
   
 
+                
               
-            
-          </ul>
-        </nav>
+            </ul>
+          </nav>
+        
       
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -1935,7 +1875,7 @@
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_3_7">
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_3_7" >
         
           
           <div class="md-nav__link md-nav__container">
@@ -1946,8 +1886,7 @@
   <span class="md-ellipsis">
     
   
-    Image management (Glance)
-  
+  Image management (Glance)
 
     
   </span>
@@ -1963,21 +1902,21 @@
             
           </div>
         
-        <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_2_3_7_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_2_3_7">
-            <span class="md-nav__icon md-icon"></span>
-            
-  
-    Image management (Glance)
-  
-
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix="">
-            
+        
+          <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_2_3_7_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_2_3_7">
+              <span class="md-nav__icon md-icon"></span>
               
-            
+  
+  Image management (Glance)
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
               
                 
+              
+                
+                  
   
   
   
@@ -1990,8 +1929,7 @@
   <span class="md-ellipsis">
     
   
-    Examining images
-  
+  Examining images
 
     
   </span>
@@ -2002,10 +1940,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -2018,8 +1956,7 @@
   <span class="md-ellipsis">
     
   
-    Listing and filtering images
-  
+  Listing and filtering images
 
     
   </span>
@@ -2030,10 +1967,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -2046,8 +1983,7 @@
   <span class="md-ellipsis">
     
   
-    Managing custom images
-  
+  Managing custom images
 
     
   </span>
@@ -2058,18 +1994,19 @@
     </li>
   
 
+                
               
-            
-          </ul>
-        </nav>
+            </ul>
+          </nav>
+        
       
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
     
@@ -2095,7 +2032,7 @@
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_3_8" checked="">
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_3_8" checked>
         
           
           <div class="md-nav__link md-nav__container">
@@ -2106,8 +2043,7 @@
   <span class="md-ellipsis">
     
   
-    Identity (Keystone)
-  
+  Identity (Keystone)
 
     
   </span>
@@ -2123,21 +2059,21 @@
             
           </div>
         
-        <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_2_3_8_label" aria-expanded="true">
-          <label class="md-nav__title" for="__nav_2_3_8">
-            <span class="md-nav__icon md-icon"></span>
-            
-  
-    Identity (Keystone)
-  
-
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix="">
-            
+        
+          <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_2_3_8_label" aria-expanded="true">
+            <label class="md-nav__title" for="__nav_2_3_8">
+              <span class="md-nav__icon md-icon"></span>
               
-            
+  
+  Identity (Keystone)
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
               
                 
+              
+                
+                  
   
   
     
@@ -2146,7 +2082,9 @@
   
     <li class="md-nav__item md-nav__item--active">
       
-      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+        <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
       
       
         
@@ -2159,8 +2097,7 @@
   <span class="md-ellipsis">
     
   
-    Application credentials
-  
+  Application credentials
 
     
   </span>
@@ -2170,15 +2107,14 @@
           <span class="md-nav__icon md-icon"></span>
         </label>
       
-      <a href="./" class="md-nav__link md-nav__link--active">
+      <a href="././" class="md-nav__link md-nav__link--active">
         
   
   
   <span class="md-ellipsis">
     
   
-    Application credentials
-  
+  Application credentials
 
     
   </span>
@@ -2189,7 +2125,8 @@
       
         
 
-<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+
+<nav class="md-nav md-nav--secondary" aria-label="On this page">
   
   
   
@@ -2198,16 +2135,16 @@
   
     <label class="md-nav__title" for="__toc">
       <span class="md-nav__icon md-icon"></span>
-      Table of contents
+      On this page
     </label>
-    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix="">
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
   <a href="#prerequisites" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Prerequisites
-      
+      </span>
     </span>
   </a>
   
@@ -2216,9 +2153,9 @@
         <li class="md-nav__item">
   <a href="#creating-application-credentials" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Creating application credentials
-      
+      </span>
     </span>
   </a>
   
@@ -2227,9 +2164,9 @@
         <li class="md-nav__item">
   <a href="#listing-and-viewing-application-credentials" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Listing and viewing application credentials
-      
+      </span>
     </span>
   </a>
   
@@ -2238,9 +2175,9 @@
         <li class="md-nav__item">
   <a href="#restricted-vs-unrestricted-credentials" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Restricted vs unrestricted credentials
-      
+      </span>
     </span>
   </a>
   
@@ -2249,9 +2186,9 @@
         <li class="md-nav__item">
   <a href="#using-application-credentials" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Using application credentials
-      
+      </span>
     </span>
   </a>
   
@@ -2260,9 +2197,9 @@
         <li class="md-nav__item">
   <a href="#troubleshooting-application-credentials-usage" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Troubleshooting application credentials usage
-      
+      </span>
     </span>
   </a>
   
@@ -2271,9 +2208,9 @@
         <li class="md-nav__item">
   <a href="#deleting-application-credentials" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Deleting application credentials
-      
+      </span>
     </span>
   </a>
   
@@ -2286,10 +2223,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -2302,8 +2239,7 @@
   <span class="md-ellipsis">
     
   
-    Changing the password of an OpenStack user
-  
+  Changing the password of an OpenStack user
 
     
   </span>
@@ -2314,18 +2250,19 @@
     </li>
   
 
+                
               
-            
-          </ul>
-        </nav>
+            </ul>
+          </nav>
+        
       
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -2349,7 +2286,7 @@
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_3_9">
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_3_9" >
         
           
           <div class="md-nav__link md-nav__container">
@@ -2360,8 +2297,7 @@
   <span class="md-ellipsis">
     
   
-    Secret storage (Barbican)
-  
+  Secret storage (Barbican)
 
     
   </span>
@@ -2377,21 +2313,21 @@
             
           </div>
         
-        <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_2_3_9_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_2_3_9">
-            <span class="md-nav__icon md-icon"></span>
-            
-  
-    Secret storage (Barbican)
-  
-
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix="">
-            
+        
+          <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_2_3_9_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_2_3_9">
+              <span class="md-nav__icon md-icon"></span>
               
-            
+  
+  Secret storage (Barbican)
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
               
                 
+              
+                
+                  
   
   
   
@@ -2404,8 +2340,7 @@
   <span class="md-ellipsis">
     
   
-    Generic secret storage
-  
+  Generic secret storage
 
     
   </span>
@@ -2416,10 +2351,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -2432,8 +2367,7 @@
   <span class="md-ellipsis">
     
   
-    Sharing secrets via ACLs
-  
+  Sharing secrets via ACLs
 
     
   </span>
@@ -2444,26 +2378,28 @@
     </li>
   
 
+                
               
-            
-          </ul>
-        </nav>
+            </ul>
+          </nav>
+        
       
     </li>
   
 
+                
               
-            
-          </ul>
-        </nav>
+            </ul>
+          </nav>
+        
       
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -2487,7 +2423,7 @@
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_4">
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_4" >
         
           
           <div class="md-nav__link md-nav__container">
@@ -2498,8 +2434,7 @@
   <span class="md-ellipsis">
     
   
-    Object storage
-  
+  Object storage
 
     
   </span>
@@ -2515,21 +2450,21 @@
             
           </div>
         
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_2_4_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_2_4">
-            <span class="md-nav__icon md-icon"></span>
-            
-  
-    Object storage
-  
-
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix="">
-            
+        
+          <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_2_4_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_2_4">
+              <span class="md-nav__icon md-icon"></span>
               
-            
+  
+  Object storage
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
               
                 
+              
+                
+                  
   
   
   
@@ -2565,7 +2500,7 @@
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_4_2">
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_4_2" >
         
           
           <div class="md-nav__link md-nav__container">
@@ -2576,8 +2511,7 @@
   <span class="md-ellipsis">
     
   
-    S3 API
-  
+  S3 API
 
     
   </span>
@@ -2593,21 +2527,21 @@
             
           </div>
         
-        <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_2_4_2_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_2_4_2">
-            <span class="md-nav__icon md-icon"></span>
-            
-  
-    S3 API
-  
-
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix="">
-            
+        
+          <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_2_4_2_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_2_4_2">
+              <span class="md-nav__icon md-icon"></span>
               
-            
+  
+  S3 API
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
               
                 
+              
+                
+                  
   
   
   
@@ -2620,8 +2554,7 @@
   <span class="md-ellipsis">
     
   
-    Working with S3-compatible credentials
-  
+  Working with S3-compatible credentials
 
     
   </span>
@@ -2632,10 +2565,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -2648,8 +2581,7 @@
   <span class="md-ellipsis">
     
   
-    Public buckets
-  
+  Public buckets
 
     
   </span>
@@ -2660,10 +2592,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -2676,8 +2608,7 @@
   <span class="md-ellipsis">
     
   
-    Pre-signed object URLs
-  
+  Pre-signed object URLs
 
     
   </span>
@@ -2688,10 +2619,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -2704,8 +2635,7 @@
   <span class="md-ellipsis">
     
   
-    Object expiry
-  
+  Object expiry
 
     
   </span>
@@ -2716,10 +2646,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -2732,8 +2662,7 @@
   <span class="md-ellipsis">
     
   
-    Object lock
-  
+  Object lock
 
     
   </span>
@@ -2744,10 +2673,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -2760,8 +2689,7 @@
   <span class="md-ellipsis">
     
   
-    Object versioning
-  
+  Object versioning
 
     
   </span>
@@ -2772,10 +2700,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -2788,8 +2716,7 @@
   <span class="md-ellipsis">
     
   
-    Object encryption (SSE-C)
-  
+  Object encryption (SSE-C)
 
     
   </span>
@@ -2800,10 +2727,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -2816,8 +2743,7 @@
   <span class="md-ellipsis">
     
   
-    Object storage utilization
-  
+  Object storage utilization
 
     
   </span>
@@ -2828,18 +2754,19 @@
     </li>
   
 
+                
               
-            
-          </ul>
-        </nav>
+            </ul>
+          </nav>
+        
       
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -2871,7 +2798,7 @@
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_4_3">
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_4_3" >
         
           
           <div class="md-nav__link md-nav__container">
@@ -2882,8 +2809,7 @@
   <span class="md-ellipsis">
     
   
-    Swift API
-  
+  Swift API
 
     
   </span>
@@ -2899,21 +2825,21 @@
             
           </div>
         
-        <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_2_4_3_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_2_4_3">
-            <span class="md-nav__icon md-icon"></span>
-            
-  
-    Swift API
-  
-
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix="">
-            
+        
+          <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_2_4_3_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_2_4_3">
+              <span class="md-nav__icon md-icon"></span>
               
-            
+  
+  Swift API
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
               
                 
+              
+                
+                  
   
   
   
@@ -2926,8 +2852,7 @@
   <span class="md-ellipsis">
     
   
-    Working with a private Swift container
-  
+  Working with a private Swift container
 
     
   </span>
@@ -2938,10 +2863,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -2954,8 +2879,7 @@
   <span class="md-ellipsis">
     
   
-    Working with a public Swift container
-  
+  Working with a public Swift container
 
     
   </span>
@@ -2966,10 +2890,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -2982,8 +2906,7 @@
   <span class="md-ellipsis">
     
   
-    Using temporary URLs
-  
+  Using temporary URLs
 
     
   </span>
@@ -2994,10 +2917,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -3010,8 +2933,7 @@
   <span class="md-ellipsis">
     
   
-    Object expiry
-  
+  Object expiry
 
     
   </span>
@@ -3022,10 +2944,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -3038,8 +2960,7 @@
   <span class="md-ellipsis">
     
   
-    Object versioning
-  
+  Object versioning
 
     
   </span>
@@ -3050,10 +2971,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -3066,8 +2987,7 @@
   <span class="md-ellipsis">
     
   
-    Object storage utilization
-  
+  Object storage utilization
 
     
   </span>
@@ -3078,26 +2998,28 @@
     </li>
   
 
+                
               
-            
-          </ul>
-        </nav>
+            </ul>
+          </nav>
+        
       
     </li>
   
 
+                
               
-            
-          </ul>
-        </nav>
+            </ul>
+          </nav>
+        
       
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -3119,7 +3041,7 @@
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_5">
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_5" >
         
           
           <div class="md-nav__link md-nav__container">
@@ -3130,8 +3052,7 @@
   <span class="md-ellipsis">
     
   
-    Kubernetes
-  
+  Kubernetes
 
     
   </span>
@@ -3147,21 +3068,21 @@
             
           </div>
         
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_2_5_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_2_5">
-            <span class="md-nav__icon md-icon"></span>
-            
-  
-    Kubernetes
-  
-
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix="">
-            
+        
+          <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_2_5_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_2_5">
+              <span class="md-nav__icon md-icon"></span>
               
-            
+  
+  Kubernetes
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
               
                 
+              
+                
+                  
   
   
   
@@ -3191,7 +3112,7 @@
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_5_2">
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_5_2" >
         
           
           <div class="md-nav__link md-nav__container">
@@ -3202,8 +3123,7 @@
   <span class="md-ellipsis">
     
   
-    Gardener
-  
+  Gardener
 
     
   </span>
@@ -3219,21 +3139,21 @@
             
           </div>
         
-        <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_2_5_2_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_2_5_2">
-            <span class="md-nav__icon md-icon"></span>
-            
-  
-    Gardener
-  
-
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix="">
-            
+        
+          <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_2_5_2_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_2_5_2">
+              <span class="md-nav__icon md-icon"></span>
               
-            
+  
+  Gardener
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
               
                 
+              
+                
+                  
   
   
   
@@ -3246,8 +3166,7 @@
   <span class="md-ellipsis">
     
   
-    Creating a Kubernetes cluster
-  
+  Creating a Kubernetes cluster
 
     
   </span>
@@ -3258,10 +3177,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -3274,8 +3193,7 @@
   <span class="md-ellipsis">
     
   
-    Managing a Kubernetes cluster
-  
+  Managing a Kubernetes cluster
 
     
   </span>
@@ -3286,10 +3204,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -3302,8 +3220,7 @@
   <span class="md-ellipsis">
     
   
-    Enabling high availability
-  
+  Enabling high availability
 
     
   </span>
@@ -3314,10 +3231,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -3330,8 +3247,7 @@
   <span class="md-ellipsis">
     
   
-    Hibernating a Kubernetes cluster
-  
+  Hibernating a Kubernetes cluster
 
     
   </span>
@@ -3342,10 +3258,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -3358,8 +3274,7 @@
   <span class="md-ellipsis">
     
   
-    Conducting rolling upgrades
-  
+  Conducting rolling upgrades
 
     
   </span>
@@ -3370,26 +3285,28 @@
     </li>
   
 
+                
               
-            
-          </ul>
-        </nav>
+            </ul>
+          </nav>
+        
       
     </li>
   
 
+                
               
-            
-          </ul>
-        </nav>
+            </ul>
+          </nav>
+        
       
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -3411,7 +3328,7 @@
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_6">
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_6" >
         
           
           <div class="md-nav__link md-nav__container">
@@ -3422,8 +3339,7 @@
   <span class="md-ellipsis">
     
   
-    AI Services
-  
+  AI Services
 
     
   </span>
@@ -3439,21 +3355,21 @@
             
           </div>
         
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_2_6_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_2_6">
-            <span class="md-nav__icon md-icon"></span>
-            
-  
-    AI Services
-  
-
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix="">
-            
+        
+          <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_2_6_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_2_6">
+              <span class="md-nav__icon md-icon"></span>
               
-            
+  
+  AI Services
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
               
                 
+              
+                
+                  
   
   
   
@@ -3487,7 +3403,7 @@
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_6_2">
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_6_2" >
         
           
           <div class="md-nav__link md-nav__container">
@@ -3498,8 +3414,7 @@
   <span class="md-ellipsis">
     
   
-    Inference
-  
+  Inference
 
     
   </span>
@@ -3515,21 +3430,21 @@
             
           </div>
         
-        <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_2_6_2_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_2_6_2">
-            <span class="md-nav__icon md-icon"></span>
-            
-  
-    Inference
-  
-
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix="">
-            
+        
+          <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_2_6_2_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_2_6_2">
+              <span class="md-nav__icon md-icon"></span>
               
-            
+  
+  Inference
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
               
                 
+              
+                
+                  
   
   
   
@@ -3542,8 +3457,7 @@
   <span class="md-ellipsis">
     
   
-    Managing API keys
-  
+  Managing API keys
 
     
   </span>
@@ -3554,10 +3468,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -3570,8 +3484,7 @@
   <span class="md-ellipsis">
     
   
-    Accessing the Cleura AI Inference Dashboard
-  
+  Accessing the Cleura AI Inference Dashboard
 
     
   </span>
@@ -3582,10 +3495,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -3598,8 +3511,7 @@
   <span class="md-ellipsis">
     
   
-    Using the Playground
-  
+  Using the Playground
 
     
   </span>
@@ -3610,10 +3522,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -3626,8 +3538,7 @@
   <span class="md-ellipsis">
     
   
-    Reviewing available models
-  
+  Reviewing available models
 
     
   </span>
@@ -3638,10 +3549,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -3654,8 +3565,7 @@
   <span class="md-ellipsis">
     
   
-    Accessing via Open WebUI
-  
+  Accessing via Open WebUI
 
     
   </span>
@@ -3666,10 +3576,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -3682,8 +3592,7 @@
   <span class="md-ellipsis">
     
   
-    Monitoring API and token usage
-  
+  Monitoring API and token usage
 
     
   </span>
@@ -3694,10 +3603,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -3710,8 +3619,7 @@
   <span class="md-ellipsis">
     
   
-    Using audio transcription
-  
+  Using audio transcription
 
     
   </span>
@@ -3722,26 +3630,28 @@
     </li>
   
 
+                
               
-            
-          </ul>
-        </nav>
+            </ul>
+          </nav>
+        
       
     </li>
   
 
+                
               
-            
-          </ul>
-        </nav>
+            </ul>
+          </nav>
+        
       
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -3781,7 +3691,7 @@
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_7">
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_7" >
         
           
           <div class="md-nav__link md-nav__container">
@@ -3792,8 +3702,7 @@
   <span class="md-ellipsis">
     
   
-    Marketplace
-  
+  Marketplace
 
     
   </span>
@@ -3809,21 +3718,21 @@
             
           </div>
         
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_2_7_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_2_7">
-            <span class="md-nav__icon md-icon"></span>
-            
-  
-    Marketplace
-  
-
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix="">
-            
+        
+          <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_2_7_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_2_7">
+              <span class="md-nav__icon md-icon"></span>
               
-            
+  
+  Marketplace
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
               
                 
+              
+                
+                  
   
   
   
@@ -3843,7 +3752,7 @@
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_7_2">
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_7_2" >
         
           
           <label class="md-nav__link" for="__nav_2_7_2" id="__nav_2_7_2_label" tabindex="0">
@@ -3853,8 +3762,7 @@
   <span class="md-ellipsis">
     
   
-    Bareos
-  
+  Bareos
 
     
   </span>
@@ -3864,19 +3772,19 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_2_7_2_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_2_7_2">
-            <span class="md-nav__icon md-icon"></span>
-            
+        
+          <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_2_7_2_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_2_7_2">
+              <span class="md-nav__icon md-icon"></span>
+              
   
-    Bareos
-  
+  Bareos
 
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix="">
-            
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
               
                 
+                  
   
   
   
@@ -3889,8 +3797,7 @@
   <span class="md-ellipsis">
     
   
-    Creating a Bareos instance
-  
+  Creating a Bareos instance
 
     
   </span>
@@ -3901,10 +3808,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -3917,8 +3824,7 @@
   <span class="md-ellipsis">
     
   
-    Deleting a Bareos instance
-  
+  Deleting a Bareos instance
 
     
   </span>
@@ -3929,18 +3835,19 @@
     </li>
   
 
+                
               
-            
-          </ul>
-        </nav>
+            </ul>
+          </nav>
+        
       
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -3960,7 +3867,7 @@
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_7_3">
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_7_3" >
         
           
           <label class="md-nav__link" for="__nav_2_7_3" id="__nav_2_7_3_label" tabindex="0">
@@ -3970,8 +3877,7 @@
   <span class="md-ellipsis">
     
   
-    Clavister NetWall
-  
+  Clavister NetWall
 
     
   </span>
@@ -3981,19 +3887,19 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_2_7_3_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_2_7_3">
-            <span class="md-nav__icon md-icon"></span>
-            
+        
+          <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_2_7_3_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_2_7_3">
+              <span class="md-nav__icon md-icon"></span>
+              
   
-    Clavister NetWall
-  
+  Clavister NetWall
 
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix="">
-            
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
               
                 
+                  
   
   
   
@@ -4006,8 +3912,7 @@
   <span class="md-ellipsis">
     
   
-    Creating a Clavister NetWall instance
-  
+  Creating a Clavister NetWall instance
 
     
   </span>
@@ -4018,10 +3923,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -4034,8 +3939,7 @@
   <span class="md-ellipsis">
     
   
-    Deleting a Clavister NetWall instance
-  
+  Deleting a Clavister NetWall instance
 
     
   </span>
@@ -4046,18 +3950,19 @@
     </li>
   
 
+                
               
-            
-          </ul>
-        </nav>
+            </ul>
+          </nav>
+        
       
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -4077,7 +3982,7 @@
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_7_4">
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_7_4" >
         
           
           <label class="md-nav__link" for="__nav_2_7_4" id="__nav_2_7_4_label" tabindex="0">
@@ -4087,8 +3992,7 @@
   <span class="md-ellipsis">
     
   
-    Grafana
-  
+  Grafana
 
     
   </span>
@@ -4098,19 +4002,19 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_2_7_4_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_2_7_4">
-            <span class="md-nav__icon md-icon"></span>
-            
+        
+          <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_2_7_4_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_2_7_4">
+              <span class="md-nav__icon md-icon"></span>
+              
   
-    Grafana
-  
+  Grafana
 
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix="">
-            
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
               
                 
+                  
   
   
   
@@ -4123,8 +4027,7 @@
   <span class="md-ellipsis">
     
   
-    Creating a Grafana instance
-  
+  Creating a Grafana instance
 
     
   </span>
@@ -4135,10 +4038,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -4151,8 +4054,7 @@
   <span class="md-ellipsis">
     
   
-    Deleting a Grafana instance
-  
+  Deleting a Grafana instance
 
     
   </span>
@@ -4163,18 +4065,19 @@
     </li>
   
 
+                
               
-            
-          </ul>
-        </nav>
+            </ul>
+          </nav>
+        
       
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -4194,7 +4097,7 @@
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_7_5">
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_7_5" >
         
           
           <label class="md-nav__link" for="__nav_2_7_5" id="__nav_2_7_5_label" tabindex="0">
@@ -4204,8 +4107,7 @@
   <span class="md-ellipsis">
     
   
-    Harbor
-  
+  Harbor
 
     
   </span>
@@ -4215,19 +4117,19 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_2_7_5_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_2_7_5">
-            <span class="md-nav__icon md-icon"></span>
-            
+        
+          <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_2_7_5_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_2_7_5">
+              <span class="md-nav__icon md-icon"></span>
+              
   
-    Harbor
-  
+  Harbor
 
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix="">
-            
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
               
                 
+                  
   
   
   
@@ -4240,8 +4142,7 @@
   <span class="md-ellipsis">
     
   
-    Creating a Harbor instance
-  
+  Creating a Harbor instance
 
     
   </span>
@@ -4252,10 +4153,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -4268,8 +4169,7 @@
   <span class="md-ellipsis">
     
   
-    Deleting a Harbor instance
-  
+  Deleting a Harbor instance
 
     
   </span>
@@ -4280,18 +4180,19 @@
     </li>
   
 
+                
               
-            
-          </ul>
-        </nav>
+            </ul>
+          </nav>
+        
       
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -4311,7 +4212,7 @@
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_7_6">
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_7_6" >
         
           
           <label class="md-nav__link" for="__nav_2_7_6" id="__nav_2_7_6_label" tabindex="0">
@@ -4321,8 +4222,7 @@
   <span class="md-ellipsis">
     
   
-    Keycloak
-  
+  Keycloak
 
     
   </span>
@@ -4332,19 +4232,19 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_2_7_6_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_2_7_6">
-            <span class="md-nav__icon md-icon"></span>
-            
+        
+          <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_2_7_6_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_2_7_6">
+              <span class="md-nav__icon md-icon"></span>
+              
   
-    Keycloak
-  
+  Keycloak
 
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix="">
-            
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
               
                 
+                  
   
   
   
@@ -4357,8 +4257,7 @@
   <span class="md-ellipsis">
     
   
-    Creating a Keycloak instance
-  
+  Creating a Keycloak instance
 
     
   </span>
@@ -4369,10 +4268,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -4385,8 +4284,7 @@
   <span class="md-ellipsis">
     
   
-    Deleting a Keycloak instance
-  
+  Deleting a Keycloak instance
 
     
   </span>
@@ -4397,18 +4295,19 @@
     </li>
   
 
+                
               
-            
-          </ul>
-        </nav>
+            </ul>
+          </nav>
+        
       
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -4428,7 +4327,7 @@
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_7_7">
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_7_7" >
         
           
           <label class="md-nav__link" for="__nav_2_7_7" id="__nav_2_7_7_label" tabindex="0">
@@ -4438,8 +4337,7 @@
   <span class="md-ellipsis">
     
   
-    Langfuse
-  
+  Langfuse
 
     
   </span>
@@ -4449,19 +4347,19 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_2_7_7_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_2_7_7">
-            <span class="md-nav__icon md-icon"></span>
-            
+        
+          <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_2_7_7_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_2_7_7">
+              <span class="md-nav__icon md-icon"></span>
+              
   
-    Langfuse
-  
+  Langfuse
 
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix="">
-            
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
               
                 
+                  
   
   
   
@@ -4474,8 +4372,7 @@
   <span class="md-ellipsis">
     
   
-    Creating a Langfuse instance
-  
+  Creating a Langfuse instance
 
     
   </span>
@@ -4486,10 +4383,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -4502,8 +4399,7 @@
   <span class="md-ellipsis">
     
   
-    Deleting a Langfuse instance
-  
+  Deleting a Langfuse instance
 
     
   </span>
@@ -4514,18 +4410,19 @@
     </li>
   
 
+                
               
-            
-          </ul>
-        </nav>
+            </ul>
+          </nav>
+        
       
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -4545,7 +4442,7 @@
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_7_8">
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_7_8" >
         
           
           <label class="md-nav__link" for="__nav_2_7_8" id="__nav_2_7_8_label" tabindex="0">
@@ -4555,8 +4452,7 @@
   <span class="md-ellipsis">
     
   
-    Matomo
-  
+  Matomo
 
     
   </span>
@@ -4566,19 +4462,19 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_2_7_8_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_2_7_8">
-            <span class="md-nav__icon md-icon"></span>
-            
+        
+          <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_2_7_8_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_2_7_8">
+              <span class="md-nav__icon md-icon"></span>
+              
   
-    Matomo
-  
+  Matomo
 
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix="">
-            
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
               
                 
+                  
   
   
   
@@ -4591,8 +4487,7 @@
   <span class="md-ellipsis">
     
   
-    Creating a Matomo instance
-  
+  Creating a Matomo instance
 
     
   </span>
@@ -4603,10 +4498,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -4619,8 +4514,7 @@
   <span class="md-ellipsis">
     
   
-    Deleting a Matomo instance
-  
+  Deleting a Matomo instance
 
     
   </span>
@@ -4631,18 +4525,19 @@
     </li>
   
 
+                
               
-            
-          </ul>
-        </nav>
+            </ul>
+          </nav>
+        
       
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -4662,7 +4557,7 @@
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_7_9">
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_7_9" >
         
           
           <label class="md-nav__link" for="__nav_2_7_9" id="__nav_2_7_9_label" tabindex="0">
@@ -4672,8 +4567,7 @@
   <span class="md-ellipsis">
     
   
-    Open WebUI
-  
+  Open WebUI
 
     
   </span>
@@ -4683,19 +4577,19 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_2_7_9_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_2_7_9">
-            <span class="md-nav__icon md-icon"></span>
-            
+        
+          <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_2_7_9_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_2_7_9">
+              <span class="md-nav__icon md-icon"></span>
+              
   
-    Open WebUI
-  
+  Open WebUI
 
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix="">
-            
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
               
                 
+                  
   
   
   
@@ -4708,8 +4602,7 @@
   <span class="md-ellipsis">
     
   
-    Creating an Open WebUI instance
-  
+  Creating an Open WebUI instance
 
     
   </span>
@@ -4720,10 +4613,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -4736,8 +4629,7 @@
   <span class="md-ellipsis">
     
   
-    Deleting a Open WebUI instance
-  
+  Deleting a Open WebUI instance
 
     
   </span>
@@ -4748,18 +4640,19 @@
     </li>
   
 
+                
               
-            
-          </ul>
-        </nav>
+            </ul>
+          </nav>
+        
       
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -4779,7 +4672,7 @@
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_7_10">
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_7_10" >
         
           
           <label class="md-nav__link" for="__nav_2_7_10" id="__nav_2_7_10_label" tabindex="0">
@@ -4789,8 +4682,7 @@
   <span class="md-ellipsis">
     
   
-    Prometheus
-  
+  Prometheus
 
     
   </span>
@@ -4800,19 +4692,19 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_2_7_10_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_2_7_10">
-            <span class="md-nav__icon md-icon"></span>
-            
+        
+          <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_2_7_10_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_2_7_10">
+              <span class="md-nav__icon md-icon"></span>
+              
   
-    Prometheus
-  
+  Prometheus
 
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix="">
-            
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
               
                 
+                  
   
   
   
@@ -4825,8 +4717,7 @@
   <span class="md-ellipsis">
     
   
-    Creating a Prometheus instance
-  
+  Creating a Prometheus instance
 
     
   </span>
@@ -4837,10 +4728,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -4853,8 +4744,7 @@
   <span class="md-ellipsis">
     
   
-    Deleting a Prometheus instance
-  
+  Deleting a Prometheus instance
 
     
   </span>
@@ -4865,18 +4755,19 @@
     </li>
   
 
+                
               
-            
-          </ul>
-        </nav>
+            </ul>
+          </nav>
+        
       
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -4896,7 +4787,7 @@
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_7_11">
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_7_11" >
         
           
           <label class="md-nav__link" for="__nav_2_7_11" id="__nav_2_7_11_label" tabindex="0">
@@ -4906,8 +4797,7 @@
   <span class="md-ellipsis">
     
   
-    Taiga
-  
+  Taiga
 
     
   </span>
@@ -4917,19 +4807,19 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_2_7_11_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_2_7_11">
-            <span class="md-nav__icon md-icon"></span>
-            
+        
+          <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_2_7_11_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_2_7_11">
+              <span class="md-nav__icon md-icon"></span>
+              
   
-    Taiga
-  
+  Taiga
 
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix="">
-            
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
               
                 
+                  
   
   
   
@@ -4942,8 +4832,7 @@
   <span class="md-ellipsis">
     
   
-    Creating a Taiga instance
-  
+  Creating a Taiga instance
 
     
   </span>
@@ -4954,10 +4843,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -4970,8 +4859,7 @@
   <span class="md-ellipsis">
     
   
-    Deleting a Taiga instance
-  
+  Deleting a Taiga instance
 
     
   </span>
@@ -4982,26 +4870,28 @@
     </li>
   
 
+                
               
-            
-          </ul>
-        </nav>
+            </ul>
+          </nav>
+        
       
     </li>
   
 
+                
               
-            
-          </ul>
-        </nav>
+            </ul>
+          </nav>
+        
       
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -5035,7 +4925,7 @@
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_8">
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_8" >
         
           
           <div class="md-nav__link md-nav__container">
@@ -5046,8 +4936,7 @@
   <span class="md-ellipsis">
     
   
-    Account &amp; Billing
-  
+  Account & Billing
 
     
   </span>
@@ -5063,21 +4952,21 @@
             
           </div>
         
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_2_8_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_2_8">
-            <span class="md-nav__icon md-icon"></span>
-            
-  
-    Account &amp; Billing
-  
-
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix="">
-            
+        
+          <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_2_8_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_2_8">
+              <span class="md-nav__icon md-icon"></span>
               
-            
+  
+  Account & Billing
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
               
                 
+              
+                
+                  
   
   
   
@@ -5090,8 +4979,7 @@
   <span class="md-ellipsis">
     
   
-    Resetting your password or reclaiming your username
-  
+  Resetting your password or reclaiming your username
 
     
   </span>
@@ -5102,10 +4990,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -5118,8 +5006,7 @@
   <span class="md-ellipsis">
     
   
-    Changing your account data
-  
+  Changing your account data
 
     
   </span>
@@ -5130,10 +5017,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -5146,8 +5033,7 @@
   <span class="md-ellipsis">
     
   
-    Managing your credit card information
-  
+  Managing your credit card information
 
     
   </span>
@@ -5158,10 +5044,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -5174,8 +5060,7 @@
   <span class="md-ellipsis">
     
   
-    Managing invoices
-  
+  Managing invoices
 
     
   </span>
@@ -5186,10 +5071,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -5202,8 +5087,7 @@
   <span class="md-ellipsis">
     
   
-    E-invoicing
-  
+  E-invoicing
 
     
   </span>
@@ -5214,10 +5098,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -5230,8 +5114,7 @@
   <span class="md-ellipsis">
     
   
-    Retrieving invoice data with the Cleura Cloud REST API
-  
+  Retrieving invoice data with the Cleura Cloud REST API
 
     
   </span>
@@ -5242,10 +5125,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -5258,8 +5141,7 @@
   <span class="md-ellipsis">
     
   
-    Deleting your account
-  
+  Deleting your account
 
     
   </span>
@@ -5270,18 +5152,19 @@
     </li>
   
 
+                
               
-            
-          </ul>
-        </nav>
+            </ul>
+          </nav>
+        
       
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -5303,7 +5186,7 @@
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_9">
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_9" >
         
           
           <div class="md-nav__link md-nav__container">
@@ -5314,8 +5197,7 @@
   <span class="md-ellipsis">
     
   
-    Support
-  
+  Support
 
     
   </span>
@@ -5331,21 +5213,21 @@
             
           </div>
         
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_2_9_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_2_9">
-            <span class="md-nav__icon md-icon"></span>
-            
-  
-    Support
-  
-
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix="">
-            
+        
+          <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_2_9_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_2_9">
+              <span class="md-nav__icon md-icon"></span>
               
-            
+  
+  Support
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
               
                 
+              
+                
+                  
   
   
   
@@ -5358,8 +5240,7 @@
   <span class="md-ellipsis">
     
   
-    Raising support issues
-  
+  Raising support issues
 
     
   </span>
@@ -5370,18 +5251,20 @@
     </li>
   
 
+                
               
-            
-          </ul>
-        </nav>
+            </ul>
+          </nav>
+        
       
     </li>
   
 
+                
               
-            
-          </ul>
-        </nav>
+            </ul>
+          </nav>
+        
       
     </li>
   
@@ -5416,7 +5299,7 @@
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3">
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" >
         
           
           <div class="md-nav__link md-nav__container">
@@ -5427,8 +5310,7 @@
   <span class="md-ellipsis">
     
   
-    Tutorials
-  
+  Tutorials
 
     
   </span>
@@ -5444,21 +5326,21 @@
             
           </div>
         
-        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_3">
-            <span class="md-nav__icon md-icon"></span>
-            
-  
-    Tutorials
-  
-
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix="">
-            
+        
+          <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_3">
+              <span class="md-nav__icon md-icon"></span>
               
-            
+  
+  Tutorials
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
               
                 
+              
+                
+                  
   
   
   
@@ -5471,8 +5353,7 @@
   <span class="md-ellipsis">
     
   
-    Ansible
-  
+  Ansible
 
     
   </span>
@@ -5483,10 +5364,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -5499,8 +5380,7 @@
   <span class="md-ellipsis">
     
   
-    Containers
-  
+  Containers
 
     
   </span>
@@ -5511,10 +5391,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -5527,8 +5407,7 @@
   <span class="md-ellipsis">
     
   
-    Heat
-  
+  Heat
 
     
   </span>
@@ -5539,10 +5418,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -5555,8 +5434,7 @@
   <span class="md-ellipsis">
     
   
-    OpenTofu
-  
+  OpenTofu
 
     
   </span>
@@ -5567,10 +5445,11 @@
     </li>
   
 
+                
               
-            
-          </ul>
-        </nav>
+            </ul>
+          </nav>
+        
       
     </li>
   
@@ -5613,7 +5492,7 @@
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4">
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4" >
         
           
           <div class="md-nav__link md-nav__container">
@@ -5624,8 +5503,7 @@
   <span class="md-ellipsis">
     
   
-    Background
-  
+  Background
 
     
   </span>
@@ -5641,21 +5519,21 @@
             
           </div>
         
-        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_4">
-            <span class="md-nav__icon md-icon"></span>
-            
-  
-    Background
-  
-
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix="">
-            
+        
+          <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_4">
+              <span class="md-nav__icon md-icon"></span>
               
-            
+  
+  Background
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
               
                 
+              
+                
+                  
   
   
   
@@ -5668,8 +5546,7 @@
   <span class="md-ellipsis">
     
   
-    CCMP vs. OpenStack API
-  
+  CCMP vs. OpenStack API
 
     
   </span>
@@ -5680,10 +5557,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -5696,8 +5573,7 @@
   <span class="md-ellipsis">
     
   
-    Deleting projects
-  
+  Deleting projects
 
     
   </span>
@@ -5708,10 +5584,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -5724,8 +5600,7 @@
   <span class="md-ellipsis">
     
   
-    Object storage
-  
+  Object storage
 
     
   </span>
@@ -5736,10 +5611,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -5752,8 +5627,7 @@
   <span class="md-ellipsis">
     
   
-    Recovery service
-  
+  Recovery service
 
     
   </span>
@@ -5764,10 +5638,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -5789,7 +5663,7 @@
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4_6">
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4_6" >
         
           
           <div class="md-nav__link md-nav__container">
@@ -5800,8 +5674,7 @@
   <span class="md-ellipsis">
     
   
-    AI Services
-  
+  AI Services
 
     
   </span>
@@ -5817,21 +5690,21 @@
             
           </div>
         
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_4_6_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_4_6">
-            <span class="md-nav__icon md-icon"></span>
-            
-  
-    AI Services
-  
-
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix="">
-            
+        
+          <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_4_6_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_4_6">
+              <span class="md-nav__icon md-icon"></span>
               
-            
+  
+  AI Services
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
               
                 
+              
+                
+                  
   
   
   
@@ -5855,7 +5728,7 @@
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4_6_2">
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4_6_2" >
         
           
           <label class="md-nav__link" for="__nav_4_6_2" id="__nav_4_6_2_label" tabindex="0">
@@ -5865,8 +5738,7 @@
   <span class="md-ellipsis">
     
   
-    Inference
-  
+  Inference
 
     
   </span>
@@ -5876,19 +5748,19 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_4_6_2_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_4_6_2">
-            <span class="md-nav__icon md-icon"></span>
-            
+        
+          <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_4_6_2_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_4_6_2">
+              <span class="md-nav__icon md-icon"></span>
+              
   
-    Inference
-  
+  Inference
 
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix="">
-            
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
               
                 
+                  
   
   
   
@@ -5901,8 +5773,7 @@
   <span class="md-ellipsis">
     
   
-    Parameters
-  
+  Parameters
 
     
   </span>
@@ -5913,10 +5784,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -5929,8 +5800,7 @@
   <span class="md-ellipsis">
     
   
-    Prompts
-  
+  Prompts
 
     
   </span>
@@ -5941,10 +5811,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -5957,8 +5827,7 @@
   <span class="md-ellipsis">
     
   
-    Embeddings
-  
+  Embeddings
 
     
   </span>
@@ -5969,10 +5838,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -5985,8 +5854,7 @@
   <span class="md-ellipsis">
     
   
-    Tokens
-  
+  Tokens
 
     
   </span>
@@ -5997,26 +5865,28 @@
     </li>
   
 
+                
               
-            
-          </ul>
-        </nav>
+            </ul>
+          </nav>
+        
       
     </li>
   
 
+                
               
-            
-          </ul>
-        </nav>
+            </ul>
+          </nav>
+        
       
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -6038,7 +5908,7 @@
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4_7">
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4_7" >
         
           
           <div class="md-nav__link md-nav__container">
@@ -6049,8 +5919,7 @@
   <span class="md-ellipsis">
     
   
-    Kubernetes
-  
+  Kubernetes
 
     
   </span>
@@ -6066,21 +5935,21 @@
             
           </div>
         
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_4_7_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_4_7">
-            <span class="md-nav__icon md-icon"></span>
-            
-  
-    Kubernetes
-  
-
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix="">
-            
+        
+          <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_4_7_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_4_7">
+              <span class="md-nav__icon md-icon"></span>
               
-            
+  
+  Kubernetes
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
               
                 
+              
+                
+                  
   
   
   
@@ -6104,7 +5973,7 @@
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4_7_2">
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4_7_2" >
         
           
           <label class="md-nav__link" for="__nav_4_7_2" id="__nav_4_7_2_label" tabindex="0">
@@ -6114,8 +5983,7 @@
   <span class="md-ellipsis">
     
   
-    Gardener
-  
+  Gardener
 
     
   </span>
@@ -6125,19 +5993,19 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_4_7_2_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_4_7_2">
-            <span class="md-nav__icon md-icon"></span>
-            
+        
+          <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_4_7_2_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_4_7_2">
+              <span class="md-nav__icon md-icon"></span>
+              
   
-    Gardener
-  
+  Gardener
 
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix="">
-            
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
               
                 
+                  
   
   
   
@@ -6150,8 +6018,7 @@
   <span class="md-ellipsis">
     
   
-    Autoscaling
-  
+  Autoscaling
 
     
   </span>
@@ -6162,10 +6029,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -6178,8 +6045,7 @@
   <span class="md-ellipsis">
     
   
-    Automatic upgrades
-  
+  Automatic upgrades
 
     
   </span>
@@ -6190,10 +6056,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -6206,8 +6072,7 @@
   <span class="md-ellipsis">
     
   
-    Garden Linux
-  
+  Garden Linux
 
     
   </span>
@@ -6218,10 +6083,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -6234,8 +6099,7 @@
   <span class="md-ellipsis">
     
   
-    Hibernation
-  
+  Hibernation
 
     
   </span>
@@ -6246,26 +6110,28 @@
     </li>
   
 
+                
               
-            
-          </ul>
-        </nav>
+            </ul>
+          </nav>
+        
       
     </li>
   
 
+                
               
-            
-          </ul>
-        </nav>
+            </ul>
+          </nav>
+        
       
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -6278,8 +6144,7 @@
   <span class="md-ellipsis">
     
   
-    Marketplace
-  
+  Marketplace
 
     
   </span>
@@ -6290,10 +6155,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -6329,7 +6194,7 @@
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4_9">
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4_9" >
         
           
           <div class="md-nav__link md-nav__container">
@@ -6340,8 +6205,7 @@
   <span class="md-ellipsis">
     
   
-    Well-Architected Framework
-  
+  Well-Architected Framework
 
     
   </span>
@@ -6357,21 +6221,21 @@
             
           </div>
         
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_4_9_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_4_9">
-            <span class="md-nav__icon md-icon"></span>
-            
-  
-    Well-Architected Framework
-  
-
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix="">
-            
+        
+          <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_4_9_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_4_9">
+              <span class="md-nav__icon md-icon"></span>
               
-            
+  
+  Well-Architected Framework
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
               
                 
+              
+                
+                  
   
   
   
@@ -6384,8 +6248,7 @@
   <span class="md-ellipsis">
     
   
-    Introduction
-  
+  Introduction
 
     
   </span>
@@ -6396,10 +6259,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -6412,8 +6275,7 @@
   <span class="md-ellipsis">
     
   
-    General Design Principles
-  
+  General Design Principles
 
     
   </span>
@@ -6424,10 +6286,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -6440,8 +6302,7 @@
   <span class="md-ellipsis">
     
   
-    Operational Excellence
-  
+  Operational Excellence
 
     
   </span>
@@ -6452,10 +6313,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -6468,8 +6329,7 @@
   <span class="md-ellipsis">
     
   
-    Security &amp; Digital Sovereignty
-  
+  Security &amp; Digital Sovereignty
 
     
   </span>
@@ -6480,10 +6340,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -6496,8 +6356,7 @@
   <span class="md-ellipsis">
     
   
-    Reliability
-  
+  Reliability
 
     
   </span>
@@ -6508,10 +6367,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -6524,8 +6383,7 @@
   <span class="md-ellipsis">
     
   
-    Performance Efficiency
-  
+  Performance Efficiency
 
     
   </span>
@@ -6536,10 +6394,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -6552,8 +6410,7 @@
   <span class="md-ellipsis">
     
   
-    Cost Optimization
-  
+  Cost Optimization
 
     
   </span>
@@ -6564,10 +6421,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -6580,8 +6437,7 @@
   <span class="md-ellipsis">
     
   
-    Running a Well-Architected Review &amp; Next Steps
-  
+  Running a Well-Architected Review &amp; Next Steps
 
     
   </span>
@@ -6592,18 +6448,20 @@
     </li>
   
 
+                
               
-            
-          </ul>
-        </nav>
+            </ul>
+          </nav>
+        
       
     </li>
   
 
+                
               
-            
-          </ul>
-        </nav>
+            </ul>
+          </nav>
+        
       
     </li>
   
@@ -6620,8 +6478,6 @@
       
         
           
-        
-      
         
       
         
@@ -6640,7 +6496,7 @@
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5">
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5" >
         
           
           <div class="md-nav__link md-nav__container">
@@ -6651,8 +6507,7 @@
   <span class="md-ellipsis">
     
   
-    Reference
-  
+  Reference
 
     
   </span>
@@ -6668,21 +6523,21 @@
             
           </div>
         
-        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_5">
-            <span class="md-nav__icon md-icon"></span>
-            
-  
-    Reference
-  
-
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix="">
-            
+        
+          <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_5">
+              <span class="md-nav__icon md-icon"></span>
               
-            
+  
+  Reference
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
               
                 
+              
+                
+                  
   
   
   
@@ -6718,7 +6573,7 @@
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5_2">
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5_2" >
         
           
           <div class="md-nav__link md-nav__container">
@@ -6729,8 +6584,7 @@
   <span class="md-ellipsis">
     
   
-    Services
-  
+  Services
 
     
   </span>
@@ -6746,21 +6600,21 @@
             
           </div>
         
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_5_2_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_5_2">
-            <span class="md-nav__icon md-icon"></span>
-            
-  
-    Services
-  
-
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix="">
-            
+        
+          <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_5_2_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_5_2">
+              <span class="md-nav__icon md-icon"></span>
               
-            
+  
+  Services
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
               
                 
+              
+                
+                  
   
   
   
@@ -6784,7 +6638,7 @@
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5_2_2">
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5_2_2" >
         
           
           <div class="md-nav__link md-nav__container">
@@ -6795,8 +6649,7 @@
   <span class="md-ellipsis">
     
   
-    Feature Support
-  
+  Feature Support
 
     
   </span>
@@ -6812,21 +6665,21 @@
             
           </div>
         
-        <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_5_2_2_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_5_2_2">
-            <span class="md-nav__icon md-icon"></span>
-            
-  
-    Feature Support
-  
-
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix="">
-            
+        
+          <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_5_2_2_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_5_2_2">
+              <span class="md-nav__icon md-icon"></span>
               
-            
+  
+  Feature Support
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
               
                 
+              
+                
+                  
   
   
   
@@ -6839,8 +6692,7 @@
   <span class="md-ellipsis">
     
   
-    Public Cloud
-  
+  Public Cloud
 
     
   </span>
@@ -6851,10 +6703,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -6867,8 +6719,7 @@
   <span class="md-ellipsis">
     
   
-    Compliant Cloud
-  
+  Compliant Cloud
 
     
   </span>
@@ -6879,18 +6730,19 @@
     </li>
   
 
+                
               
-            
-          </ul>
-        </nav>
+            </ul>
+          </nav>
+        
       
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -6916,7 +6768,7 @@
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5_2_3">
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5_2_3" >
         
           
           <div class="md-nav__link md-nav__container">
@@ -6927,8 +6779,7 @@
   <span class="md-ellipsis">
     
   
-    Limitations
-  
+  Limitations
 
     
   </span>
@@ -6944,21 +6795,21 @@
             
           </div>
         
-        <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_5_2_3_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_5_2_3">
-            <span class="md-nav__icon md-icon"></span>
-            
-  
-    Limitations
-  
-
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix="">
-            
+        
+          <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_5_2_3_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_5_2_3">
+              <span class="md-nav__icon md-icon"></span>
               
-            
+  
+  Limitations
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
               
                 
+              
+                
+                  
   
   
   
@@ -6971,8 +6822,7 @@
   <span class="md-ellipsis">
     
   
-    OpenStack
-  
+  OpenStack
 
     
   </span>
@@ -6983,10 +6833,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -6999,8 +6849,7 @@
   <span class="md-ellipsis">
     
   
-    Object storage
-  
+  Object storage
 
     
   </span>
@@ -7011,10 +6860,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -7027,8 +6876,7 @@
   <span class="md-ellipsis">
     
   
-    Kubernetes
-  
+  Kubernetes
 
     
   </span>
@@ -7039,18 +6887,19 @@
     </li>
   
 
+                
               
-            
-          </ul>
-        </nav>
+            </ul>
+          </nav>
+        
       
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -7070,7 +6919,7 @@
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5_2_4">
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5_2_4" >
         
           
           <div class="md-nav__link md-nav__container">
@@ -7081,8 +6930,7 @@
   <span class="md-ellipsis">
     
   
-    Flavors
-  
+  Flavors
 
     
   </span>
@@ -7093,29 +6941,15 @@
             
           </div>
         
-        <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_5_2_4_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_5_2_4">
-            <span class="md-nav__icon md-icon"></span>
-            
-  
-    Flavors
-  
-
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix="">
-            
-              
-            
-          </ul>
-        </nav>
+        
       
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -7135,7 +6969,7 @@
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5_2_5">
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5_2_5" >
         
           
           <div class="md-nav__link md-nav__container">
@@ -7146,8 +6980,7 @@
   <span class="md-ellipsis">
     
   
-    Volumes
-  
+  Volumes
 
     
   </span>
@@ -7158,29 +6991,15 @@
             
           </div>
         
-        <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_5_2_5_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_5_2_5">
-            <span class="md-nav__icon md-icon"></span>
-            
-  
-    Volumes
-  
-
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix="">
-            
-              
-            
-          </ul>
-        </nav>
+        
       
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -7200,7 +7019,7 @@
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5_2_6">
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5_2_6" >
         
           
           <div class="md-nav__link md-nav__container">
@@ -7211,8 +7030,7 @@
   <span class="md-ellipsis">
     
   
-    Images
-  
+  Images
 
     
   </span>
@@ -7223,29 +7041,15 @@
             
           </div>
         
-        <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_5_2_6_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_5_2_6">
-            <span class="md-nav__icon md-icon"></span>
-            
-  
-    Images
-  
-
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix="">
-            
-              
-            
-          </ul>
-        </nav>
+        
       
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -7267,7 +7071,7 @@
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5_2_7">
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5_2_7" >
         
           
           <div class="md-nav__link md-nav__container">
@@ -7278,8 +7082,7 @@
   <span class="md-ellipsis">
     
   
-    AI
-  
+  AI
 
     
   </span>
@@ -7295,21 +7098,21 @@
             
           </div>
         
-        <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_5_2_7_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_5_2_7">
-            <span class="md-nav__icon md-icon"></span>
-            
-  
-    AI
-  
-
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix="">
-            
+        
+          <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_5_2_7_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_5_2_7">
+              <span class="md-nav__icon md-icon"></span>
               
-            
+  
+  AI
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
               
                 
+              
+                
+                  
   
   
   
@@ -7333,7 +7136,7 @@
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5_2_7_2">
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5_2_7_2" >
         
           
           <div class="md-nav__link md-nav__container">
@@ -7344,8 +7147,7 @@
   <span class="md-ellipsis">
     
   
-    Inference
-  
+  Inference
 
     
   </span>
@@ -7361,21 +7163,21 @@
             
           </div>
         
-        <nav class="md-nav" data-md-level="4" aria-labelledby="__nav_5_2_7_2_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_5_2_7_2">
-            <span class="md-nav__icon md-icon"></span>
-            
-  
-    Inference
-  
-
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix="">
-            
+        
+          <nav class="md-nav" data-md-level="4" aria-labelledby="__nav_5_2_7_2_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_5_2_7_2">
+              <span class="md-nav__icon md-icon"></span>
               
-            
+  
+  Inference
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
               
                 
+              
+                
+                  
   
   
   
@@ -7388,8 +7190,7 @@
   <span class="md-ellipsis">
     
   
-    Available models
-  
+  Available models
 
     
   </span>
@@ -7400,10 +7201,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -7416,8 +7217,7 @@
   <span class="md-ellipsis">
     
   
-    API documentation and endpoints
-  
+  API documentation and endpoints
 
     
   </span>
@@ -7428,26 +7228,28 @@
     </li>
   
 
+                
               
-            
-          </ul>
-        </nav>
+            </ul>
+          </nav>
+        
       
     </li>
   
 
+                
               
-            
-          </ul>
-        </nav>
+            </ul>
+          </nav>
+        
       
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -7467,7 +7269,7 @@
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5_2_8">
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5_2_8" >
         
           
           <div class="md-nav__link md-nav__container">
@@ -7478,8 +7280,7 @@
   <span class="md-ellipsis">
     
   
-    DNS
-  
+  DNS
 
     
   </span>
@@ -7490,29 +7291,15 @@
             
           </div>
         
-        <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_5_2_8_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_5_2_8">
-            <span class="md-nav__icon md-icon"></span>
-            
-  
-    DNS
-  
-
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix="">
-            
-              
-            
-          </ul>
-        </nav>
+        
       
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -7536,7 +7323,7 @@
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5_2_9">
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5_2_9" >
         
           
           <div class="md-nav__link md-nav__container">
@@ -7547,8 +7334,7 @@
   <span class="md-ellipsis">
     
   
-    Service Versions
-  
+  Service Versions
 
     
   </span>
@@ -7564,21 +7350,21 @@
             
           </div>
         
-        <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_5_2_9_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_5_2_9">
-            <span class="md-nav__icon md-icon"></span>
-            
-  
-    Service Versions
-  
-
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix="">
-            
+        
+          <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_5_2_9_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_5_2_9">
+              <span class="md-nav__icon md-icon"></span>
               
-            
+  
+  Service Versions
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
               
                 
+              
+                
+                  
   
   
   
@@ -7591,8 +7377,7 @@
   <span class="md-ellipsis">
     
   
-    Public Cloud
-  
+  Public Cloud
 
     
   </span>
@@ -7603,10 +7388,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -7619,8 +7404,7 @@
   <span class="md-ellipsis">
     
   
-    Compliant Cloud
-  
+  Compliant Cloud
 
     
   </span>
@@ -7631,26 +7415,28 @@
     </li>
   
 
+                
               
-            
-          </ul>
-        </nav>
+            </ul>
+          </nav>
+        
       
     </li>
   
 
+                
               
-            
-          </ul>
-        </nav>
+            </ul>
+          </nav>
+        
       
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -7668,7 +7454,7 @@
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5_3">
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5_3" >
         
           
           <label class="md-nav__link" for="__nav_5_3" id="__nav_5_3_label" tabindex="0">
@@ -7678,8 +7464,7 @@
   <span class="md-ellipsis">
     
   
-    Tools
-  
+  Quotas
 
     
   </span>
@@ -7689,2667 +7474,19 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_5_3_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_5_3">
-            <span class="md-nav__icon md-icon"></span>
-            
-  
-    Tools
-  
-
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix="">
-            
-              
-                
-  
-  
-  
-  
-    
-    
-      
-        
-          
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-    
-    
-    
-    
-    <li class="md-nav__item md-nav__item--nested">
-      
-        
-        
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5_3_1">
-        
-          
-          <div class="md-nav__link md-nav__container">
-            <a href="../../../../reference/tools/cleura-cli/" class="md-nav__link ">
-              
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    cleura CLI
-  
-
-    
-  </span>
-  
-  
-
-            </a>
-            
-              
-              <label class="md-nav__link " for="__nav_5_3_1" id="__nav_5_3_1_label" tabindex="0">
-                <span class="md-nav__icon md-icon"></span>
-              </label>
-            
-          </div>
-        
-        <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_5_3_1_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_5_3_1">
-            <span class="md-nav__icon md-icon"></span>
-            
-  
-    cleura CLI
-  
-
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix="">
-            
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../../../reference/tools/cleura-cli/configuration/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Configuration
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../../../reference/tools/cleura-cli/gardener/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Gardener Kubernetes clusters
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../../../reference/tools/cleura-cli/openstack/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    OpenStack identity (projects, users, roles)
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../../../reference/tools/cleura-cli/release-verification/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Verifying releases
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../../../reference/tools/cleura-cli/shell-completion/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Shell completion
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../../../reference/tools/cleura-cli/users/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Cleura account users
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    
-    
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-    
-    
-    
-    
-    <li class="md-nav__item md-nav__item--nested">
-      
-        
-        
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5_3_1_8">
-        
-          
-          <label class="md-nav__link" for="__nav_5_3_1_8" id="__nav_5_3_1_8_label" tabindex="0">
-            
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Reference
-  
-
-    
-  </span>
-  
-  
-
-            <span class="md-nav__icon md-icon"></span>
-          </label>
-        
-        <nav class="md-nav" data-md-level="4" aria-labelledby="__nav_5_3_1_8_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_5_3_1_8">
-            <span class="md-nav__icon md-icon"></span>
-            
-  
-    Reference
-  
-
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix="">
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../../../reference/tools/cleura-cli/reference/cleura/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Cleura
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../../../reference/tools/cleura-cli/reference/cleura_completion/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Cleura completion
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../../../reference/tools/cleura-cli/reference/cleura_completion_bash/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Cleura completion bash
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../../../reference/tools/cleura-cli/reference/cleura_completion_fish/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Cleura completion fish
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../../../reference/tools/cleura-cli/reference/cleura_completion_powershell/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Cleura completion powershell
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../../../reference/tools/cleura-cli/reference/cleura_completion_zsh/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Cleura completion zsh
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../../../reference/tools/cleura-cli/reference/cleura_config/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Cleura config
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../../../reference/tools/cleura-cli/reference/cleura_config_get-credentials/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Cleura config get credentials
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../../../reference/tools/cleura-cli/reference/cleura_config_path/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Cleura config path
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../../../reference/tools/cleura-cli/reference/cleura_config_profile/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Cleura config profile
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../../../reference/tools/cleura-cli/reference/cleura_config_profile_current/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Cleura config profile current
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../../../reference/tools/cleura-cli/reference/cleura_config_profile_delete/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Cleura config profile delete
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../../../reference/tools/cleura-cli/reference/cleura_config_profile_list/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Cleura config profile list
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../../../reference/tools/cleura-cli/reference/cleura_config_profile_rename/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Cleura config profile rename
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../../../reference/tools/cleura-cli/reference/cleura_config_profile_set/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Cleura config profile set
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../../../reference/tools/cleura-cli/reference/cleura_config_profile_use/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Cleura config profile use
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../../../reference/tools/cleura-cli/reference/cleura_config_view/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Cleura config view
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../../../reference/tools/cleura-cli/reference/cleura_gardener/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Cleura gardener
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../../../reference/tools/cleura-cli/reference/cleura_gardener_cloud-profile/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Cleura gardener cloud profile
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../../../reference/tools/cleura-cli/reference/cleura_gardener_cloud-profile_list/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Cleura gardener cloud profile list
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../../../reference/tools/cleura-cli/reference/cleura_gardener_cloud-profile_show/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Cleura gardener cloud profile show
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../../../reference/tools/cleura-cli/reference/cleura_gardener_project/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Cleura gardener project
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../../../reference/tools/cleura-cli/reference/cleura_gardener_project_bootstrap/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Cleura gardener project bootstrap
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../../../reference/tools/cleura-cli/reference/cleura_gardener_shoot/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Cleura gardener shoot
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../../../reference/tools/cleura-cli/reference/cleura_gardener_shoot_ca/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Cleura gardener shoot ca
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../../../reference/tools/cleura-cli/reference/cleura_gardener_shoot_ca_rotate/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Cleura gardener shoot ca rotate
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../../../reference/tools/cleura-cli/reference/cleura_gardener_shoot_ca_status/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Cleura gardener shoot ca status
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../../../reference/tools/cleura-cli/reference/cleura_gardener_shoot_check-name/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Cleura gardener shoot check name
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../../../reference/tools/cleura-cli/reference/cleura_gardener_shoot_enable-ha/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Cleura gardener shoot enable ha
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../../../reference/tools/cleura-cli/reference/cleura_gardener_shoot_get/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Cleura gardener shoot get
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../../../reference/tools/cleura-cli/reference/cleura_gardener_shoot_hibernate/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Cleura gardener shoot hibernate
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../../../reference/tools/cleura-cli/reference/cleura_gardener_shoot_kubeconfig/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Cleura gardener shoot kubeconfig
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../../../reference/tools/cleura-cli/reference/cleura_gardener_shoot_list/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Cleura gardener shoot list
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../../../reference/tools/cleura-cli/reference/cleura_gardener_shoot_maintain/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Cleura gardener shoot maintain
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../../../reference/tools/cleura-cli/reference/cleura_gardener_shoot_monitoring/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Cleura gardener shoot monitoring
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../../../reference/tools/cleura-cli/reference/cleura_gardener_shoot_monitoring_credentials/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Cleura gardener shoot monitoring credentials
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../../../reference/tools/cleura-cli/reference/cleura_gardener_shoot_monitoring_node/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Cleura gardener shoot monitoring node
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../../../reference/tools/cleura-cli/reference/cleura_gardener_shoot_monitoring_nodes/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Cleura gardener shoot monitoring nodes
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../../../reference/tools/cleura-cli/reference/cleura_gardener_shoot_monitoring_worker-group/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Cleura gardener shoot monitoring worker group
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../../../reference/tools/cleura-cli/reference/cleura_gardener_shoot_reconcile/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Cleura gardener shoot reconcile
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../../../reference/tools/cleura-cli/reference/cleura_gardener_shoot_retry/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Cleura gardener shoot retry
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../../../reference/tools/cleura-cli/reference/cleura_gardener_shoot_ssh-key/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Cleura gardener shoot ssh key
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../../../reference/tools/cleura-cli/reference/cleura_gardener_shoot_wake/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Cleura gardener shoot wake
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../../../reference/tools/cleura-cli/reference/cleura_gardener_shoot_worker-group/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Cleura gardener shoot worker group
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../../../reference/tools/cleura-cli/reference/cleura_gardener_shoot_worker-group_list/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Cleura gardener shoot worker group list
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../../../reference/tools/cleura-cli/reference/cleura_login/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Cleura login
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../../../reference/tools/cleura-cli/reference/cleura_logout/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Cleura logout
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../../../reference/tools/cleura-cli/reference/cleura_openstack/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Cleura openstack
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../../../reference/tools/cleura-cli/reference/cleura_openstack_domain/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Cleura openstack domain
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../../../reference/tools/cleura-cli/reference/cleura_openstack_domain_list/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Cleura openstack domain list
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../../../reference/tools/cleura-cli/reference/cleura_openstack_project/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Cleura openstack project
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../../../reference/tools/cleura-cli/reference/cleura_openstack_project_create/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Cleura openstack project create
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../../../reference/tools/cleura-cli/reference/cleura_openstack_project_edit/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Cleura openstack project edit
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../../../reference/tools/cleura-cli/reference/cleura_openstack_project_list/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Cleura openstack project list
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../../../reference/tools/cleura-cli/reference/cleura_openstack_role/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Cleura openstack role
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../../../reference/tools/cleura-cli/reference/cleura_openstack_role_assignment/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Cleura openstack role assignment
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../../../reference/tools/cleura-cli/reference/cleura_openstack_role_assignment_create/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Cleura openstack role assignment create
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../../../reference/tools/cleura-cli/reference/cleura_openstack_role_assignment_delete/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Cleura openstack role assignment delete
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../../../reference/tools/cleura-cli/reference/cleura_openstack_role_assignment_list/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Cleura openstack role assignment list
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../../../reference/tools/cleura-cli/reference/cleura_openstack_role_list/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Cleura openstack role list
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../../../reference/tools/cleura-cli/reference/cleura_openstack_user/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Cleura openstack user
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../../../reference/tools/cleura-cli/reference/cleura_openstack_user_create/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Cleura openstack user create
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../../../reference/tools/cleura-cli/reference/cleura_openstack_user_delete/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Cleura openstack user delete
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../../../reference/tools/cleura-cli/reference/cleura_openstack_user_list/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Cleura openstack user list
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../../../reference/tools/cleura-cli/reference/cleura_user/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Cleura user
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../../../reference/tools/cleura-cli/reference/cleura_user_create/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Cleura user create
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../../../reference/tools/cleura-cli/reference/cleura_user_delete/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Cleura user delete
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../../../reference/tools/cleura-cli/reference/cleura_user_edit/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Cleura user edit
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../../../reference/tools/cleura-cli/reference/cleura_user_get/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Cleura user get
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../../../reference/tools/cleura-cli/reference/cleura_user_list/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Cleura user list
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../../../reference/tools/cleura-cli/reference/cleura_user_privilege/" class="md-nav__link">
         
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Cleura user privilege
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../../../reference/tools/cleura-cli/reference/cleura_user_privilege_list/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Cleura user privilege list
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../../../reference/tools/cleura-cli/reference/cleura_user_privilege_set/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Cleura user privilege set
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../../../reference/tools/cleura-cli/reference/cleura_user_privilege_unset/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Cleura user privilege unset
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
+          <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_5_3_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_5_3">
+              <span class="md-nav__icon md-icon"></span>
               
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../../../reference/tools/cleura-cli/reference/cleura_version/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Cleura version
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../../../reference/tools/cleura-cli/reference/cleura_whoami/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Cleura whoami
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-          </ul>
-        </nav>
-      
-    </li>
-  
-
-              
-            
-          </ul>
-        </nav>
-      
-    </li>
-  
-
-              
-            
-          </ul>
-        </nav>
-      
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    
-    
-      
-        
-      
-    
-    
-    
-    
-    <li class="md-nav__item md-nav__item--nested">
-      
-        
-        
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5_4">
-        
-          
-          <label class="md-nav__link" for="__nav_5_4" id="__nav_5_4_label" tabindex="0">
-            
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Quotas
-  
-
-    
-  </span>
-  
-  
-
-            <span class="md-nav__icon md-icon"></span>
-          </label>
-        
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_5_4_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_5_4">
-            <span class="md-nav__icon md-icon"></span>
-            
-  
-    Quotas
   
+  Quotas
 
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix="">
-            
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
               
                 
+                  
   
   
   
@@ -10362,8 +7499,7 @@
   <span class="md-ellipsis">
     
   
-    OpenStack
-  
+  OpenStack
 
     
   </span>
@@ -10374,18 +7510,19 @@
     </li>
   
 
+                
               
-            
-          </ul>
-        </nav>
+            </ul>
+          </nav>
+        
       
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -10409,7 +7546,7 @@
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5_5">
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5_4" >
         
           
           <div class="md-nav__link md-nav__container">
@@ -10420,8 +7557,7 @@
   <span class="md-ellipsis">
     
   
-    API
-  
+  API
 
     
   </span>
@@ -10431,27 +7567,27 @@
             </a>
             
               
-              <label class="md-nav__link " for="__nav_5_5" id="__nav_5_5_label" tabindex="0">
+              <label class="md-nav__link " for="__nav_5_4" id="__nav_5_4_label" tabindex="0">
                 <span class="md-nav__icon md-icon"></span>
               </label>
             
           </div>
         
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_5_5_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_5_5">
-            <span class="md-nav__icon md-icon"></span>
-            
-  
-    API
-  
-
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix="">
-            
+        
+          <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_5_4_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_5_4">
+              <span class="md-nav__icon md-icon"></span>
               
-            
+  
+  API
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
               
                 
+              
+                
+                  
   
   
   
@@ -10471,7 +7607,7 @@
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5_5_2">
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5_4_2" >
         
           
           <div class="md-nav__link md-nav__container">
@@ -10482,8 +7618,7 @@
   <span class="md-ellipsis">
     
   
-    Cleura Cloud REST API
-  
+  Cleura Cloud REST API
 
     
   </span>
@@ -10494,29 +7629,15 @@
             
           </div>
         
-        <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_5_5_2_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_5_5_2">
-            <span class="md-nav__icon md-icon"></span>
-            
-  
-    Cleura Cloud REST API
-  
-
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix="">
-            
-              
-            
-          </ul>
-        </nav>
+        
       
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -10536,7 +7657,7 @@
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5_5_3">
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5_4_3" >
         
           
           <div class="md-nav__link md-nav__container">
@@ -10547,8 +7668,7 @@
   <span class="md-ellipsis">
     
   
-    OpenStack API
-  
+  OpenStack API
 
     
   </span>
@@ -10559,37 +7679,24 @@
             
           </div>
         
-        <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_5_5_3_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_5_5_3">
-            <span class="md-nav__icon md-icon"></span>
-            
-  
-    OpenStack API
-  
-
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix="">
-            
-              
-            
-          </ul>
-        </nav>
+        
       
     </li>
   
 
+                
               
-            
-          </ul>
-        </nav>
+            </ul>
+          </nav>
+        
       
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -10609,7 +7716,7 @@
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5_6">
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5_5" >
         
           
           <div class="md-nav__link md-nav__container">
@@ -10620,8 +7727,7 @@
   <span class="md-ellipsis">
     
   
-    Legal
-  
+  Legal
 
     
   </span>
@@ -10632,29 +7738,16 @@
             
           </div>
         
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_5_6_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_5_6">
-            <span class="md-nav__icon md-icon"></span>
-            
-  
-    Legal
-  
-
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix="">
-            
-              
-            
-          </ul>
-        </nav>
+        
       
     </li>
   
 
+                
               
-            
-          </ul>
-        </nav>
+            </ul>
+          </nav>
+        
       
     </li>
   
@@ -10691,7 +7784,7 @@
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_6">
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_6" >
         
           
           <div class="md-nav__link md-nav__container">
@@ -10702,8 +7795,7 @@
   <span class="md-ellipsis">
     
   
-    You can help!
-  
+  You can help!
 
     
   </span>
@@ -10719,21 +7811,21 @@
             
           </div>
         
-        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_6_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_6">
-            <span class="md-nav__icon md-icon"></span>
-            
-  
-    You can help!
-  
-
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix="">
-            
+        
+          <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_6_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_6">
+              <span class="md-nav__icon md-icon"></span>
               
-            
+  
+  You can help!
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
               
                 
+              
+                
+                  
   
   
   
@@ -10746,8 +7838,7 @@
   <span class="md-ellipsis">
     
   
-    Reporting issues
-  
+  Reporting issues
 
     
   </span>
@@ -10758,10 +7849,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -10774,8 +7865,7 @@
   <span class="md-ellipsis">
     
   
-    Modifying content on this site
-  
+  Modifying content on this site
 
     
   </span>
@@ -10786,10 +7876,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -10802,8 +7892,7 @@
   <span class="md-ellipsis">
     
   
-    Quality checks
-  
+  Quality checks
 
     
   </span>
@@ -10814,10 +7903,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -10830,8 +7919,7 @@
   <span class="md-ellipsis">
     
   
-    Style guide
-  
+  Style guide
 
     
   </span>
@@ -10842,10 +7930,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -10858,8 +7946,7 @@
   <span class="md-ellipsis">
     
   
-    AI-assisted contributions
-  
+  AI-assisted contributions
 
     
   </span>
@@ -10870,10 +7957,11 @@
     </li>
   
 
+                
               
-            
-          </ul>
-        </nav>
+            </ul>
+          </nav>
+        
       
     </li>
   
@@ -10893,8 +7981,7 @@
   <span class="md-ellipsis">
     
   
-    About this site
-  
+  About this site
 
     
   </span>
@@ -10914,12 +8001,14 @@
             
             
               
-              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc">
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
                 <div class="md-sidebar__scrollwrap">
+                  
                   <div class="md-sidebar__inner">
                     
 
-<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+
+<nav class="md-nav md-nav--secondary" aria-label="On this page">
   
   
   
@@ -10928,16 +8017,16 @@
   
     <label class="md-nav__title" for="__toc">
       <span class="md-nav__icon md-icon"></span>
-      Table of contents
+      On this page
     </label>
-    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix="">
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
   <a href="#prerequisites" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Prerequisites
-      
+      </span>
     </span>
   </a>
   
@@ -10946,9 +8035,9 @@
         <li class="md-nav__item">
   <a href="#creating-application-credentials" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Creating application credentials
-      
+      </span>
     </span>
   </a>
   
@@ -10957,9 +8046,9 @@
         <li class="md-nav__item">
   <a href="#listing-and-viewing-application-credentials" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Listing and viewing application credentials
-      
+      </span>
     </span>
   </a>
   
@@ -10968,9 +8057,9 @@
         <li class="md-nav__item">
   <a href="#restricted-vs-unrestricted-credentials" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Restricted vs unrestricted credentials
-      
+      </span>
     </span>
   </a>
   
@@ -10979,9 +8068,9 @@
         <li class="md-nav__item">
   <a href="#using-application-credentials" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Using application credentials
-      
+      </span>
     </span>
   </a>
   
@@ -10990,9 +8079,9 @@
         <li class="md-nav__item">
   <a href="#troubleshooting-application-credentials-usage" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Troubleshooting application credentials usage
-      
+      </span>
     </span>
   </a>
   
@@ -11001,9 +8090,9 @@
         <li class="md-nav__item">
   <a href="#deleting-application-credentials" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Deleting application credentials
-      
+      </span>
     </span>
   </a>
   
@@ -11021,14 +8110,17 @@
             <div class="md-content" data-md-component="content">
               
               <article class="md-content__inner md-typeset">
+                <a id="__skip" tabindex="-1"></a>
                 
                   
-
 
   
     <a href="https://github.com/cleura/docs/edit/main/docs/howto/openstack/keystone/app-creds.md" title="Edit this page" class="md-content__button md-icon" rel="edit">
       
-      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M10 20H6V4h7v5h5v3.1l2-2V8l-6-6H6c-1.1 0-2 .9-2 2v16c0 1.1.9 2 2 2h4zm10.2-7c.1 0 .3.1.4.2l1.3 1.3c.2.2.2.6 0 .8l-1 1-2.1-2.1 1-1c.1-.1.2-.2.4-.2m0 3.9L14.1 23H12v-2.1l6.1-6.1z"></path></svg>
+      <span aria-hidden="true">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M10 20H6V4h7v5h5v3.1l2-2V8l-6-6H6c-1.1 0-2 .9-2 2v16c0 1.1.9 2 2 2h4zm10.2-7c.1 0 .3.1.4.2l1.3 1.3c.2.2.2.6 0 .8l-1 1-2.1-2.1 1-1c.1-.1.2-.2.4-.2m0 3.9L14.1 23H12v-2.1l6.1-6.1z"/></svg>
+      </span>
+      <span class="md-visually-hidden">Edit this page</span>
     </a>
   
   
@@ -11041,9 +8133,9 @@ Applications can still authenticate using the application credentials ID along w
 That way, this sensitive piece of information does not have to be embedded in any particular application configuration.</p>
 <p>One major security feature of application credentials is their capacity for expiration.
 More often than not, application credentials are made to automatically expire after a certain date and time.
-Passwords, on the other hand, persist essentially forever — unless they are invalidated manually.</p>
+Passwords, on the other hand, persist essentially forever --- unless they are invalidated manually.</p>
 <h2 id="prerequisites">Prerequisites</h2>
-<p>In Cleura&nbsp;Cloud, you manage application credentials with the OpenStack CLI, so make sure to <a href="../../../getting-started/enable-openstack-cli/">enable it</a> for the region you are interested in.</p>
+<p>In Cleura Cloud, you manage application credentials with the OpenStack CLI, so make sure to <a href="../../../getting-started/enable-openstack-cli/">enable it</a> for the region you are interested in.</p>
 <h2 id="creating-application-credentials">Creating application credentials</h2>
 <p>To create new application credentials with an expiration date, decide on a name and then use the <code>openstack</code> client like so:</p>
 <div class="highlight"><pre><span></span><code><span class="gp">$ </span>openstack<span class="w"> </span>application<span class="w"> </span>credential<span class="w"> </span>create<span class="w"> </span>--expiration<span class="w"> </span><span class="s1">'2024-04-30T12:00:00'</span><span class="w"> </span>angry_lamarr
@@ -11123,7 +8215,7 @@ You can do that using the <code>--description</code> parameter, like in the exam
 <span class="go">| f1d745eea095db9   |                | cba4376e72cc3e9   | between GOH, YFB  | 31T23:59:59.000000  |</span>
 <span class="go">+-------------------+----------------+-------------------+-------------------+---------------------+</span>
 </code></pre></div>
-<p>You may select specific columns…</p>
+<p>You may select specific columns...</p>
 <div class="highlight"><pre><span></span><code><span class="gp">$ </span>openstack<span class="w"> </span>application<span class="w"> </span>credential<span class="w"> </span>list<span class="w"> </span>-c<span class="w"> </span>ID<span class="w"> </span>-c<span class="w"> </span>Name<span class="w"> </span>-c<span class="w"> </span><span class="s2">"Expires At"</span>
 
 <span class="go">+----------------------------------+----------------+----------------------------+</span>
@@ -11134,7 +8226,7 @@ You can do that using the <code>--description</code> parameter, like in the exam
 <span class="go">| 43649f148bbe46ab8f1d745eea095db9 | goofy_dijkstra | 2024-08-31T23:59:59.000000 |</span>
 <span class="go">+----------------------------------+----------------+----------------------------+</span>
 </code></pre></div>
-<p>…or choose a different output format, like JSON:</p>
+<p>...or choose a different output format, like JSON:</p>
 <div class="highlight"><pre><span></span><code><span class="gp">$ </span>openstack<span class="w"> </span>application<span class="w"> </span>credential<span class="w"> </span>list<span class="w"> </span>-f<span class="w"> </span>json
 
 <span class="go">[</span>
@@ -11264,7 +8356,7 @@ Any command you might try will fail, returning an error like in the following ex
 
 <span class="go">Error authenticating with application credential: Application credentials cannot request a scope. (HTTP 401) (Request-ID: req-d59edba0-2cb5-450b-83c7-f094bd8e5654)</span>
 </code></pre></div>
-<p>This happens because either of the <code>OS_PROJECT_NAME</code> or <code>OS_TENANT_NAME</code> variables is initialized, causing the <code>openstack</code> client to request a project scope for your token — and that is not allowed.</p>
+<p>This happens because either of the <code>OS_PROJECT_NAME</code> or <code>OS_TENANT_NAME</code> variables is initialized, causing the <code>openstack</code> client to request a project scope for your token --- and that is not allowed.</p>
 <p>This is why we advised making sure no pre-existing <code>OS_</code> variable is set <em>before</em> initializing the four <code>OS_</code> variables <code>openstack</code> needs, in order to use your application credentials.</p>
 <p>You might want to add this function to your <code>.bashrc</code>:</p>
 <div class="highlight"><pre><span></span><code><span class="k">function</span><span class="w"> </span>unset_os_vars<span class="o">()</span><span class="w"> </span><span class="o">{</span>
@@ -11287,6 +8379,8 @@ Any command you might try will fail, returning an error like in the following ex
 
 
 
+
+
   
     
   
@@ -11300,7 +8394,7 @@ Any command you might try will fail, returning an error like in the following ex
       
   <span class="md-source-file__fact">
     <span class="md-icon" title="Last update">
-      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M21 13.1c-.1 0-.3.1-.4.2l-1 1 2.1 2.1 1-1c.2-.2.2-.6 0-.8l-1.3-1.3c-.1-.1-.2-.2-.4-.2m-1.9 1.8-6.1 6V23h2.1l6.1-6.1zM12.5 7v5.2l4 2.4-1 1L11 13V7zM11 21.9c-5.1-.5-9-4.8-9-9.9C2 6.5 6.5 2 12 2c5.3 0 9.6 4.1 10 9.3-.3-.1-.6-.2-1-.2s-.7.1-1 .2C19.6 7.2 16.2 4 12 4c-4.4 0-8 3.6-8 8 0 4.1 3.1 7.5 7.1 7.9l-.1.2z"></path></svg>
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M21 13.1c-.1 0-.3.1-.4.2l-1 1 2.1 2.1 1-1c.2-.2.2-.6 0-.8l-1.3-1.3c-.1-.1-.2-.2-.4-.2m-1.9 1.8-6.1 6V23h2.1l6.1-6.1zM12.5 7v5.2l4 2.4-1 1L11 13V7zM11 21.9c-5.1-.5-9-4.8-9-9.9C2 6.5 6.5 2 12 2c5.3 0 9.6 4.1 10 9.3-.3-.1-.6-.2-1-.2s-.7.1-1 .2C19.6 7.2 16.2 4 12 4c-4.4 0-8 3.6-8 8 0 4.1 3.1 7.5 7.1 7.9l-.1.2z"/></svg>
     </span>
     <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-iso_date" title="January 7, 2026 15:15:50 UTC">2026-01-07</span>
   </span>
@@ -11310,7 +8404,7 @@ Any command you might try will fail, returning an error like in the following ex
       
   <span class="md-source-file__fact">
     <span class="md-icon" title="Created">
-      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M14.47 15.08 11 13V7h1.5v5.25l3.08 1.83c-.41.28-.79.62-1.11 1m-1.39 4.84c-.36.05-.71.08-1.08.08-4.42 0-8-3.58-8-8s3.58-8 8-8 8 3.58 8 8c0 .37-.03.72-.08 1.08.69.1 1.33.32 1.92.64.1-.56.16-1.13.16-1.72 0-5.5-4.5-10-10-10S2 6.5 2 12s4.47 10 10 10c.59 0 1.16-.06 1.72-.16-.32-.59-.54-1.23-.64-1.92M18 15v3h-3v2h3v3h2v-3h3v-2h-3v-3z"></path></svg>
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M14.47 15.08 11 13V7h1.5v5.25l3.08 1.83c-.41.28-.79.62-1.11 1m-1.39 4.84c-.36.05-.71.08-1.08.08-4.42 0-8-3.58-8-8s3.58-8 8-8 8 3.58 8 8c0 .37-.03.72-.08 1.08.69.1 1.33.32 1.92.64.1-.56.16-1.13.16-1.72 0-5.5-4.5-10-10-10S2 6.5 2 12s4.47 10 10 10c.59 0 1.16-.06 1.72-.16-.32-.59-.54-1.23-.64-1.92M18 15v3h-3v2h3v3h2v-3h3v-2h-3v-3z"/></svg>
     </span>
     <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-iso_date" title="January 23, 2024 11:05:06 UTC">2024-01-23</span>
   </span>
@@ -11322,7 +8416,7 @@ Any command you might try will fail, returning an error like in the following ex
   <span class="md-source-file__fact">
     <span class="md-icon" title="Contributors">
       
-        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 5.5A3.5 3.5 0 0 1 15.5 9a3.5 3.5 0 0 1-3.5 3.5A3.5 3.5 0 0 1 8.5 9 3.5 3.5 0 0 1 12 5.5M5 8c.56 0 1.08.15 1.53.42-.15 1.43.27 2.85 1.13 3.96C7.16 13.34 6.16 14 5 14a3 3 0 0 1-3-3 3 3 0 0 1 3-3m14 0a3 3 0 0 1 3 3 3 3 0 0 1-3 3c-1.16 0-2.16-.66-2.66-1.62a5.54 5.54 0 0 0 1.13-3.96c.45-.27.97-.42 1.53-.42M5.5 18.25c0-2.07 2.91-3.75 6.5-3.75s6.5 1.68 6.5 3.75V20h-13zM0 20v-1.5c0-1.39 1.89-2.56 4.45-2.9-.59.68-.95 1.62-.95 2.65V20zm24 0h-3.5v-1.75c0-1.03-.36-1.97-.95-2.65 2.56.34 4.45 1.51 4.45 2.9z"></path></svg>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 5.5A3.5 3.5 0 0 1 15.5 9a3.5 3.5 0 0 1-3.5 3.5A3.5 3.5 0 0 1 8.5 9 3.5 3.5 0 0 1 12 5.5M5 8c.56 0 1.08.15 1.53.42-.15 1.43.27 2.85 1.13 3.96C7.16 13.34 6.16 14 5 14a3 3 0 0 1-3-3 3 3 0 0 1 3-3m14 0a3 3 0 0 1 3 3 3 3 0 0 1-3 3c-1.16 0-2.16-.66-2.66-1.62a5.54 5.54 0 0 0 1.13-3.96c.45-.27.97-.42 1.53-.42M5.5 18.25c0-2.07 2.91-3.75 6.5-3.75s6.5 1.68 6.5 3.75V20h-13zM0 20v-1.5c0-1.39 1.89-2.56 4.45-2.9-.59.68-.95 1.62-.95 2.65V20zm24 0h-3.5v-1.75c0-1.03-.36-1.97-.95-2.65 2.56.34 4.45 1.51 4.45 2.9z"/></svg>
       
     </span>
     <nav>
@@ -11357,14 +8451,14 @@ Any command you might try will fail, returning an error like in the following ex
       <div class="md-copyright">
   
     <div class="md-copyright__highlight">
-      <a href="https://creativecommons.org/licenses/by-sa/4.0/"> <img src="../../../../assets/external/mirrors.creativecommons.org/presskit/buttons/80x15/svg/by-sa.svg"> </a>
+      <a href="https://creativecommons.org/licenses/by-sa/4.0/"> <img src="../../../../assets/external/mirrors.creativecommons.org/presskit/buttons/80x15/svg/by-sa.svg" /> </a>
 
     </div>
   
   
     Made with
-    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
-      Material for MkDocs
+    <a href="https://zensical.org/" target="_blank" rel="noopener">
+      Zensical
     </a>
   
 </div>
@@ -11374,7 +8468,7 @@ Any command you might try will fail, returning an error like in the following ex
 </footer>
       
     </div>
-    <div class="md-dialog" data-md-component="dialog">
+    <div class="md-dialog" data-md-component="dialog" role="status" aria-atomic="true">
       <div class="md-dialog__inner md-typeset"></div>
     </div>
     
@@ -11382,32 +8476,20 @@ Any command you might try will fail, returning an error like in the following ex
     
       
       
-      <script id="__config" type="application/json">{"annotate": null, "base": "../../../..", "features": ["navigation.indexes", "content.action.edit"], "search": "../../../../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": {"default": "non-existent default; this is intentional", "provider": "mike"}}</script>
+      
+      
+        
+        
+          
+        
+      <script id="__config" type="application/json">{"annotate":null,"base":"../../../..","features":["navigation.indexes","content.action.edit"],"redirect":"../../../../redirect.json","search":"../../../../assets/javascripts/workers/search.719e0d91.min.js","tags":null,"translations":{"clipboard.copied":"Copied to clipboard","clipboard.copy":"Copy to clipboard","clipboard.error":"Could not copy to clipboard","search.result.more.one":"1 more on this page","search.result.more.other":"# more on this page","search.result.none":"No matching documents","search.result.one":"1 matching document","search.result.other":"# matching documents","search.result.placeholder":"Type to start searching","search.result.term.missing":"Missing","select.version":"Select version"},"version":{"default":"non-existent default; this is intentional","provider":"mike"}}</script>
     
     
-      <script src="../../../../assets/javascripts/bundle.a5f9d56c.min.js"></script>
+      <script src="../../../../assets/javascripts/bundle.ef37db6d.min.js"></script>
+      
       
         <script src="../../../../assets/js/open_in_new_tab.js"></script>
       
     
-  
-<script id="init-glightbox">document.querySelectorAll('.glightbox').forEach(function(element) {
-    try {
-        var img = element.querySelector('img');
-        if (img) {
-            const imageSrc = img.dataset.src || img.src;
-            if (imageSrc) {
-                element.setAttribute('href', imageSrc);
-            } else {
-                console.log('No img element with src or data-src attribute found');
-            }
-        } else {
-            console.log('No img element found');
-        }
-    } catch (error) {
-        console.log('Error:', error);
-    }
-});
-const lightbox = GLightbox({"touchNavigation": true, "loop": false, "zoomable": true, "draggable": true, "openEffect": "zoom", "closeEffect": "zoom", "slideEffect": "slide"});
-document$.subscribe(()=>{ lightbox.reload(); });
-</script></body></html>
+  </body>
+</html>
