@@ -1,1 +1,1 @@
-../../../../submodules/launch-pad/ansible.md
+../../../.submodules/launch-pad/ansible.md
