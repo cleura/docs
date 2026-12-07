@@ -27,13 +27,13 @@ First, create a fork of the documentation repository:
 
     Then, proceed to create a new local checkout of your fork:
     ```bash
-    git clone git@github.com:<yourusername>/<your-repo-fork> {{ brand | lower }}-docs
-    cd {{ brand | lower }}-docs
+    git clone git@github.com:<yourusername>/<your-repo-fork> {{company|lower}}-docs
+    cd {{company|lower}}-docs
     ```
 === "`gh` client"
     ```bash
-    gh repo fork --clone {{ config.repo_url }} -- {{ brand | lower }}-docs
-    cd {{ brand | lower }}-docs
+    gh repo fork --clone {{ config.repo_url }} -- {{company|lower}}-docs
+    cd {{company|lower}}-docs
     ```
 
 Next, create a local topic branch and make your modifications:
@@ -66,21 +66,12 @@ To see your changes as you work on them, you can use [tox](https://tox.wiki/en/l
 Having created a topic branch with your modifications, run:
 
 ```bash
-cd {{ brand | lower }}-docs
+cd {{company|lower}}-docs
 git checkout <your-topic-branch-name>
 tox -e serve
 ```
 
 A local copy of the documentation will then run on your local machine and be accessible from <http://localhost:8000> in your browser.
-
-When planning to make several changes in rapid succession, you may want to speed up site rendering after each change.
-You may do so by disabling a plugin that checks all links (including external links) for accessibility:
-
-```bash
-cd {{ brand | lower }}-docs
-export DOCS_ENABLE_HTMLPROOFER=false
-tox -e serve
-```
 
 ## Commit messages
 
