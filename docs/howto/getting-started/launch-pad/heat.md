@@ -1,1 +1,1 @@
-../../../../submodules/launch-pad/heat.md
+../../../.submodules/launch-pad/heat.md

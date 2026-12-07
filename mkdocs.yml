@@ -132,16 +132,23 @@ theme:
   logo: assets/logo.png
   name: material
   palette:
+    # Palette toggle for automatic mode
+    - media: "(prefers-color-scheme)"
+      toggle:
+        icon: lucide/sun-moon
+        name: "Switch to light mode"
+    # Palette toggle for light mode
     - media: "(prefers-color-scheme: light)"
       scheme: default
       toggle:
-        icon: fontawesome/solid/moon
+        icon: lucide/sun
         name: "Switch to dark mode"
+    # Palette toggle for dark mode
     - media: "(prefers-color-scheme: dark)"
       scheme: slate
       toggle:
-        icon: fontawesome/solid/sun
-        name: "Switch to light mode"
+        icon: lucide/moon
+        name: "Switch to system preference"
   variant: classic
 validation:
   absolute_links: warn
