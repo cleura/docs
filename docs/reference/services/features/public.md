@@ -32,7 +32,7 @@
 | Swift API                                                      | :material-check: | :material-check: | :material-check: |
 
 
-## Networking (Layer 2/3)
+## Networking
 |                      | Kna1             | Sto2             | Fra1             |
 | -------------------- | ---------------- | ---------------- | ---------------- |
 | IPv4 (with NAT)      | :material-check: | :material-check: | :material-check: |

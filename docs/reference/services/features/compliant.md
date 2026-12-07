@@ -48,7 +48,7 @@ Users may define policies so that a specific bucket is located in a single AZ.
 > As a result, new VMs in {{api_region}} may take longer to initialize.
 
 
-## Networking (Layer 2/3)
+## Networking
 
 |                      | Sto1HS           | Sto2HS           | Sto-Com          |
 | -------------------- | ---------------- | ---------------- | ---------------- |
