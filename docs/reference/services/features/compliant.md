@@ -30,7 +30,7 @@
 | Swift API                                               | :material-check: | :material-check: | :material-check: |
 
 
-## Networking (Layer 2/3)
+## Networking
 
 |                      | Sto1HS           | Sto2HS           | Sto-Com          |
 | -------------------- | ---------------- | ---------------- | ---------------- |
