@@ -45,9 +45,7 @@ done
 
 if test $DOCS_SITE_URL = "http://localhost:8000"; then
   # Build the docs, then launch a local Python server in the background.
-  # This ought to be functionally equivalent to running "mkdocs serve",
-  # but it isn't: "mkdocs serve" does not rebuild the sitemap.
-  mkdocs build --strict
+  zensical build --clean
   python -m http.server -b 127.0.0.1 -d site/ \
     >http.server.out 2>http.server.err &
   server_pid=$!
