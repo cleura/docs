@@ -10614,13 +10614,13 @@ You can <a href="https://docs.github.com/en/get-started/quickstart/fork-a-repo">
 <p>Open <a href="https://github.com/cleura/docs">our GitHub repo</a> and click the <em>Fork</em> button.
 When you create your new fork, it's fine to leave the <em>Copy the <code>main</code> branch only</em> option enabled.</p>
 <p>Then, proceed to create a new local checkout of your fork:
-<div class="highlight"><pre><span></span><code>git<span class="w"> </span>clone<span class="w"> </span>git@github.com:&lt;yourusername&gt;/&lt;your-repo-fork&gt;<span class="w"> </span>cleura<span class="w"> </span>cloud-docs
-<span class="nb">cd</span><span class="w"> </span>cleura<span class="w"> </span>cloud-docs
+<div class="highlight"><pre><span></span><code>git<span class="w"> </span>clone<span class="w"> </span>git@github.com:&lt;yourusername&gt;/&lt;your-repo-fork&gt;<span class="w"> </span>cleura-docs
+<span class="nb">cd</span><span class="w"> </span>cleura-docs
 </code></pre></div></p>
 </div>
 <div class="tabbed-block">
-<div class="highlight"><pre><span></span><code>gh<span class="w"> </span>repo<span class="w"> </span>fork<span class="w"> </span>--clone<span class="w"> </span>https://github.com/cleura/docs<span class="w"> </span>--<span class="w"> </span>cleura<span class="w"> </span>cloud-docs
-<span class="nb">cd</span><span class="w"> </span>cleura<span class="w"> </span>cloud-docs
+<div class="highlight"><pre><span></span><code>gh<span class="w"> </span>repo<span class="w"> </span>fork<span class="w"> </span>--clone<span class="w"> </span>https://github.com/cleura/docs<span class="w"> </span>--<span class="w"> </span>cleura-docs
+<span class="nb">cd</span><span class="w"> </span>cleura-docs
 </code></pre></div>
 </div>
 </div>
@@ -10650,17 +10650,11 @@ Then, open your browser to the URL suggested by the <code>git push</code> comman
 <h2 id="monitoring-changes-as-you-edit">Monitoring changes as you edit</h2>
 <p>To see your changes as you work on them, you can use <a href="https://tox.wiki/en/latest/">tox</a>.
 Having created a topic branch with your modifications, run:</p>
-<div class="highlight"><pre><span></span><code><span class="nb">cd</span><span class="w"> </span>cleura<span class="w"> </span>cloud-docs
+<div class="highlight"><pre><span></span><code><span class="nb">cd</span><span class="w"> </span>cleura-docs
 git<span class="w"> </span>checkout<span class="w"> </span>&lt;your-topic-branch-name&gt;
 tox<span class="w"> </span>-e<span class="w"> </span>serve
 </code></pre></div>
 <p>A local copy of the documentation will then run on your local machine and be accessible from <a href="http://localhost:8000">http://localhost:8000</a> in your browser.</p>
-<p>When planning to make several changes in rapid succession, you may want to speed up site rendering after each change.
-You may do so by disabling a plugin that checks all links (including external links) for accessibility:</p>
-<div class="highlight"><pre><span></span><code><span class="nb">cd</span><span class="w"> </span>cleura<span class="w"> </span>cloud-docs
-<span class="nb">export</span><span class="w"> </span><span class="nv">DOCS_ENABLE_HTMLPROOFER</span><span class="o">=</span><span class="nb">false</span>
-tox<span class="w"> </span>-e<span class="w"> </span>serve
-</code></pre></div>
 <h2 id="commit-messages">Commit messages</h2>
 <p>When you submit a change, you will need to provide a commit message, which is very nearly as important as the change itself.
 Excellent guides on what constitutes a good commit message are available from <a href="https://tbaggery.com/2008/04/19/a-note-about-git-commit-messages.html">Tim Pope</a> and <a href="https://web.archive.org/web/20251013150312/https://www.gazlene.net/getting-work-done-in-open-source.html">Colleen Murphy</a>.</p>
@@ -10697,7 +10691,7 @@ Please make sure that your commit message starts with one of the following prefi
     <span class="md-icon" title="Last update">
       <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M21 13.1c-.1 0-.3.1-.4.2l-1 1 2.1 2.1 1-1c.2-.2.2-.6 0-.8l-1.3-1.3c-.1-.1-.2-.2-.4-.2m-1.9 1.8-6.1 6V23h2.1l6.1-6.1zM12.5 7v5.2l4 2.4-1 1L11 13V7zM11 21.9c-5.1-.5-9-4.8-9-9.9C2 6.5 6.5 2 12 2c5.3 0 9.6 4.1 10 9.3-.3-.1-.6-.2-1-.2s-.7.1-1 .2C19.6 7.2 16.2 4 12 4c-4.4 0-8 3.6-8 8 0 4.1 3.1 7.5 7.1 7.9l-.1.2z"/></svg>
     </span>
-    <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-iso_date" title="May 26, 2026 09:43:21 UTC">2026-05-26</span>
+    <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-iso_date" title="December 7, 2026 14:18:37 UTC">2026-12-07</span>
   </span>
 
     
