@@ -1,3 +1,18 @@
 #!/bin/sh
 
+set -e
+
 tox -e gitlint
+
+contributors="docs/contrib/contributors.md"
+author=$(git log -1 --format=%an)
+
+if ! grep -Fxq "* ${author}" "$contributors"; then
+    echo "* $author" >> "$contributors"
+    git add "$contributors"
+
+    echo "Commit author ${author} not yet listed in ${contributors}." >&2
+    echo "Added ${author} to ${contributors} and staged the change." >&2
+    echo "Run \"git commit --amend --no-edit\" to fix this." >&2
+    exit 1
+fi
