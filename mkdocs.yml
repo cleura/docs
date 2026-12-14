@@ -149,7 +149,7 @@ theme:
       toggle:
         icon: lucide/moon
         name: "Switch to system preference"
-  variant: classic
+  variant: modern
 validation:
   absolute_links: warn
   omitted_files: warn
