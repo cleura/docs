@@ -16,6 +16,7 @@ To install `kubectl`, follow [the official documentation](https://kubernetes.io/
 You can access your shoot cluster using a **certificate-based** kubeconfig file.
 Such a kubeconfig is valid for a predefined amount of time, during which it can be used for accessing the corresponding shoot cluster with `cluster-admin` privileges.
 The credentials associated with this type of kubeconfig are client certificates with time-limited validity.
+Alternatively, if your shoot cluster accepts tokens from an external identity provider, you can access it with an [IdP-based kubeconfig](oidc-kubeconfig.md).
 
 To get a kubeconfig file for a shoot cluster, in the {{gui}} click on the cluster row to bring its properties into full view and go to the *KubeConfig* tab.
 
