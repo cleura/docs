@@ -166,4 +166,5 @@ In the example below, we have the Plutono dashboard displaying graphical informa
 ## Interacting with your cluster
 
 Once your new shoot cluster is operational, you can [start interacting with it](kubectl.md).
+If you want your cluster to authenticate users via an external identity provider, you can [configure an external IdP](configure-external-idp.md) and [obtain an IdP-based kubeconfig](oidc-kubeconfig.md) for it.
 
