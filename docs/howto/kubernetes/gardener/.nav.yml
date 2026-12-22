@@ -3,6 +3,8 @@ nav:
   - index.md
   - create-shoot-cluster.md
   - kubectl.md
+  - configure-external-idp.md
+  - oidc-kubeconfig.md
   - high-avail.md
   - hibernate-shoot-cluster.md
   - rolling-upgrades.md
