@@ -37,6 +37,9 @@
         <loc>https://docs.cleura.cloud/sto2hs/background/kubernetes/gardener/autoupgrades/</loc>
       </url>
       <url>
+        <loc>https://docs.cleura.cloud/sto2hs/background/kubernetes/gardener/external-idp/</loc>
+      </url>
+      <url>
         <loc>https://docs.cleura.cloud/sto2hs/background/kubernetes/gardener/garden-linux/</loc>
       </url>
       <url>
@@ -187,6 +190,9 @@
         <loc>https://docs.cleura.cloud/sto2hs/howto/kubernetes/gardener/</loc>
       </url>
       <url>
+        <loc>https://docs.cleura.cloud/sto2hs/howto/kubernetes/gardener/configure-external-idp/</loc>
+      </url>
+      <url>
         <loc>https://docs.cleura.cloud/sto2hs/howto/kubernetes/gardener/create-shoot-cluster/</loc>
       </url>
       <url>
@@ -197,6 +203,9 @@
       </url>
       <url>
         <loc>https://docs.cleura.cloud/sto2hs/howto/kubernetes/gardener/kubectl/</loc>
+      </url>
+      <url>
+        <loc>https://docs.cleura.cloud/sto2hs/howto/kubernetes/gardener/oidc-kubeconfig/</loc>
       </url>
       <url>
         <loc>https://docs.cleura.cloud/sto2hs/howto/kubernetes/gardener/rolling-upgrades/</loc>
@@ -494,6 +503,9 @@
       </url>
       <url>
         <loc>https://docs.cleura.cloud/sto2hs/reference/services/images/</loc>
+      </url>
+      <url>
+        <loc>https://docs.cleura.cloud/sto2hs/reference/services/kubernetes/gardener/</loc>
       </url>
       <url>
         <loc>https://docs.cleura.cloud/sto2hs/reference/services/limitations/</loc>
