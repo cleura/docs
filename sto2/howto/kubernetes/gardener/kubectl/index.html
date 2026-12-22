@@ -20,14 +20,14 @@
         <link rel="prev" href="../create-shoot-cluster/">
       
       
-        <link rel="next" href="../high-avail/">
+        <link rel="next" href="../configure-external-idp/">
       
       
         
       
       
       <link rel="icon" href="../../../../assets/favicon.ico">
-      <meta name="generator" content="zensical-0.1.6">
+      <meta name="generator" content="zensical-0.1.7">
     
     
       
@@ -38,7 +38,7 @@
       
         
       
-      <link rel="stylesheet" href="../../../../assets/stylesheets/modern/main.66234c7e.min.css">
+      <link rel="stylesheet" href="../../../../assets/stylesheets/modern/main.eb881c21.min.css">
       
         
           
@@ -2988,6 +2988,10 @@
       
         
       
+        
+      
+        
+      
     
     
     
@@ -3198,6 +3202,60 @@
   
 </nav>
       
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../configure-external-idp/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Configuring an external IdP
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../oidc-kubeconfig/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Using an IdP-based kubeconfig
+
+    
+  </span>
+  
+  
+
+      </a>
     </li>
   
 
@@ -5962,6 +6020,8 @@
       
         
       
+        
+      
     
     
     
@@ -6043,6 +6103,33 @@
     
   
   Automatic upgrades
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../background/kubernetes/gardener/external-idp/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  External IdP authentication
 
     
   </span>
@@ -6546,6 +6633,8 @@
       
         
           
+        
+      
         
       
         
@@ -7307,6 +7396,115 @@
     
       
         
+      
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5_2_9" >
+        
+          
+          <label class="md-nav__link" for="__nav_5_2_9" id="__nav_5_2_9_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Kubernetes
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        
+          <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_5_2_9_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_5_2_9">
+              <span class="md-nav__icon md-icon"></span>
+              
+  
+  Kubernetes
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
+              
+                
+                  
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5_2_9_1" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../../../reference/services/kubernetes/gardener/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Gardener
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+          </div>
+        
+        
+      
+    </li>
+  
+
+                
+              
+            </ul>
+          </nav>
+        
+      
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    
+    
+      
+        
           
         
       
@@ -7322,7 +7520,7 @@
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5_2_9" >
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5_2_10" >
         
           
           <div class="md-nav__link md-nav__container">
@@ -7343,15 +7541,15 @@
             </a>
             
               
-              <label class="md-nav__link " for="__nav_5_2_9" id="__nav_5_2_9_label" tabindex="0">
+              <label class="md-nav__link " for="__nav_5_2_10" id="__nav_5_2_10_label" tabindex="0">
                 <span class="md-nav__icon md-icon"></span>
               </label>
             
           </div>
         
         
-          <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_5_2_9_label" aria-expanded="false">
-            <label class="md-nav__title" for="__nav_5_2_9">
+          <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_5_2_10_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_5_2_10">
               <span class="md-nav__icon md-icon"></span>
               
   
@@ -10730,7 +10928,8 @@ To install <code>kubectl</code>, follow <a href="https://kubernetes.io/docs/task
 <h2 id="extracting-the-kubeconfig-file">Extracting the kubeconfig file</h2>
 <p>You can access your shoot cluster using a <strong>certificate-based</strong> kubeconfig file.
 Such a kubeconfig is valid for a predefined amount of time, during which it can be used for accessing the corresponding shoot cluster with <code>cluster-admin</code> privileges.
-The credentials associated with this type of kubeconfig are client certificates with time-limited validity.</p>
+The credentials associated with this type of kubeconfig are client certificates with time-limited validity.
+Alternatively, if your shoot cluster accepts tokens from an external identity provider, you can access it with an <a href="../oidc-kubeconfig/">IdP-based kubeconfig</a>.</p>
 <p>To get a kubeconfig file for a shoot cluster, in the Cleura Cloud Management Panel click on the cluster row to bring its properties into full view and go to the <em>KubeConfig</em> tab.</p>
 <p>Notice that you may set the duration of the kubeconfig file validity.</p>
 <p><a class="glightbox" data-type="image" href="../assets/shoot_kubeconfig_cert_01_light.png#only-light"><img alt="KubeConfig tab in Gardener Shoot view" src="../assets/shoot_kubeconfig_cert_01_light.png#only-light" /></a>
@@ -10897,7 +11096,7 @@ This time, click the <em>Back</em> button, or the CA bundle creation process wil
     <span class="md-icon" title="Last update">
       <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M21 13.1c-.1 0-.3.1-.4.2l-1 1 2.1 2.1 1-1c.2-.2.2-.6 0-.8l-1.3-1.3c-.1-.1-.2-.2-.4-.2m-1.9 1.8-6.1 6V23h2.1l6.1-6.1zM12.5 7v5.2l4 2.4-1 1L11 13V7zM11 21.9c-5.1-.5-9-4.8-9-9.9C2 6.5 6.5 2 12 2c5.3 0 9.6 4.1 10 9.3-.3-.1-.6-.2-1-.2s-.7.1-1 .2C19.6 7.2 16.2 4 12 4c-4.4 0-8 3.6-8 8 0 4.1 3.1 7.5 7.1 7.9l-.1.2z"/></svg>
     </span>
-    <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-iso_date" title="May 6, 2026 10:26:10 UTC">2026-05-06</span>
+    <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-iso_date" title="December 18, 2026 15:36:14 UTC">2026-12-18</span>
   </span>
 
     
@@ -10986,7 +11185,7 @@ This time, click the <em>Back</em> button, or the CA bundle creation process wil
       <script id="__config" type="application/json">{"annotate":null,"base":"../../../..","features":["navigation.indexes","content.action.edit"],"redirect":"../../../../redirect.json","search":"../../../../assets/javascripts/workers/search.719e0d91.min.js","tags":null,"translations":{"clipboard.copied":"Copied to clipboard","clipboard.copy":"Copy to clipboard","clipboard.error":"Could not copy to clipboard","search.result.more.one":"1 more on this page","search.result.more.other":"# more on this page","search.result.none":"No matching documents","search.result.one":"1 matching document","search.result.other":"# matching documents","search.result.placeholder":"Type to start searching","search.result.term.missing":"Missing","select.version":"Select version"},"version":{"default":"non-existent default; this is intentional","provider":"mike"}}</script>
     
     
-      <script src="../../../../assets/javascripts/bundle.6e080b7b.min.js"></script>
+      <script src="../../../../assets/javascripts/bundle.40ef154a.min.js"></script>
       
       
         <script src="../../../../assets/js/open_in_new_tab.js"></script>
